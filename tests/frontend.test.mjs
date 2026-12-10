@@ -1,0 +1,15 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {Script} from 'node:vm';
+const html=readFileSync('index.html','utf8');
+const config=JSON.parse(readFileSync('vercel.json','utf8'));
+test('inline JS parses',()=>{for(const m of html.matchAll(/<script>([\s\S]*?)<\/script>/g))new Script(m[1]);});
+test('approved assessment route',()=>{assert.ok(html.includes('href="/get-started"'));assert.ok(config.rewrites.some(r=>r.source==='/get-started'&&r.destination==='/index.html'));assert.ok(html.includes("location.pathname==='/get-started'"));});
+test('no catch-all rewrite',()=>assert.equal(config.rewrites.length,1));
+test('hero priority',()=>assert.match(html,/7652054[^>]*fetchpriority="high" loading="eager"/));
+test('menu accessibility',()=>{assert.ok(html.includes('aria-controls="nav"'));assert.ok(html.includes("e.key==='Escape'"));});
+test('approved image IDs',()=>{for(const id of [7652054,30689114,9159042,6281879,5324969,30678213])assert.ok(html.includes('/photos/'+id+'/'));});
+test('assessment has five choices',()=>assert.equal([...html.matchAll(/name="need"/g)].length,5));
+test('approved contacts',()=>{assert.ok(html.includes('mailto:tidatzsupport@gmail.com'));assert.ok(html.includes('https://wa.me/255740703069'));});
+test('translation coverage',()=>{const t=JSON.parse(html.match(/const translations=(\{.*?\});let lang=/s)[1]);for(const m of html.matchAll(/data-t="(\d+)"/g))assert.equal(t[m[1]].length,2);});
