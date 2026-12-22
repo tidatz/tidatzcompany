@@ -2,7 +2,9 @@ import {readFileSync} from 'node:fs';
 const decisions=JSON.parse(readFileSync(new URL('../docs/approved-decisions.json',import.meta.url)));
 const foundation={
  'D001.identity':['partial','index.html; dashboard/index.html','Public production smoke test; full content/accessibility regression'],
- 'D001.operations':['locked','db/foundation.sql; db/sms-auth-gate.sql','AI providers, workers, authorization, approval, budget, quality, recovery and production execution'],
+ 'D001.operations':['locked','db/oms-foundation.sql; db/oms-transitions.sql; src/oms-policy.mjs; src/service-planner.mjs','AI provider, live worker, actual service integrations, artifact and recovery evidence'],
+ 'D001.aiProvider':['locked','db/foundation.sql; db/oms-foundation.sql','User instructed no AI activation; verify provider and bounded budget before execution'],
+ 'D004.paymentProvider':['blocked','db/snippe-reconciliation.sql; src/integrations/snippe.mjs; tests/snippe.test.mjs','Credentials, durable trusted webhook and intent persistence, real provider test; no transactions authorized'],
  'D002.registration':['blocked','db/sms-auth-gate.sql; dashboard/index.html','Configure and verify SMS, secure signup/recovery'],
  'D002.authenticationAmendment':['blocked','db/sms-auth-gate.sql; db/foundation-regression.sql','Provider; phone confirmations; real SMS OTP; secure recovery; Founder MFA'],
  'D002.landing':['partial','index.html; dashboard/api.mjs; tests/dashboard-api.test.mjs','Authenticated end-to-end flow after SMS readiness'],
@@ -10,7 +12,7 @@ const foundation={
  'D002.activation':['partial','dashboard/index.html; execution lock','Production account access verified; no charge for dashboard'],
  'D002.dashboard':['partial','dashboard/index.html; dashboard/dashboard.mjs','Authenticated Business/Academy switching; actual Academy content not implemented'],
  'D004.catalog':['partial','src/service-catalog.mjs; db/foundation.sql; tests/service-catalog.test.mjs; db/foundation-regression.sql','Trusted per-service evidence, pricing, founder activation and end-to-end readiness'],
- 'D004.ordering':['partial','public.tida_inquiries; dashboard/dashboard.mjs','Full order and AI consultation, scope, quote, payment, risk approval'],
+ 'D004.ordering':['partial','public.tida_inquiries; public.tida_work_orders; db/oms-transitions.sql; src/service-planner.mjs','Full authenticated order and AI consultation, quote/scope acceptance, real execution evidence'],
 };
 function walk(obj,prefix=''){return Object.entries(obj).flatMap(([k,v])=>v!==null&&typeof v==='object'?walk(v,prefix+k+'.'):[[prefix+k,v]]);}
 export function buildMatrix(){return walk(decisions).map(([id,value])=>{

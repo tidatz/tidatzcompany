@@ -1,7 +1,8 @@
 id	decision	status	implementation evidence	acceptance outstanding
 D001.choice	E	not-verified		Implement decision semantics, tests and production evidence
 D001.identity	TIDA TZ remains the existing technology and digital marketing company serving businesses and providing practical training	partial	index.html; dashboard/index.html	Public production smoke test; full content/accessibility regression
-D001.operations	AI-operated OMS; customers have dashboards; no conventional staff workflow	locked	db/foundation.sql; db/sms-auth-gate.sql	AI providers, workers, authorization, approval, budget, quality, recovery and production execution
+D001.operations	AI-operated OMS; customers have dashboards; no conventional staff workflow	locked	db/oms-foundation.sql; db/oms-transitions.sql; src/oms-policy.mjs; src/service-planner.mjs	AI provider, live worker, actual service integrations, artifact and recovery evidence
+D001.aiProvider	none yet; prepare execution engines without activation	locked	db/foundation.sql; db/oms-foundation.sql	User instructed no AI activation; verify provider and bounded budget before execution
 D002.registration	instant	blocked	db/sms-auth-gate.sql; dashboard/index.html	Configure and verify SMS, secure signup/recovery
 D002.landing	intent	partial	index.html; dashboard/api.mjs; tests/dashboard-api.test.mjs	Authenticated end-to-end flow after SMS readiness
 D002.businesses	multiple	partial	db/foundation.sql; db/foundation-regression.sql; dashboard/dashboard.mjs	Production authenticated browser CRUD and role/tenant tests
@@ -18,10 +19,11 @@ D003.portfolio.academy	true	not-verified		Implement decision semantics, tests an
 D003.delivery	all	not-verified		Implement decision semantics, tests and production evidence
 D004.catalog	readiness	partial	src/service-catalog.mjs; db/foundation.sql; tests/service-catalog.test.mjs; db/foundation-regression.sql	Trusted per-service evidence, pricing, founder activation and end-to-end readiness
 D004.diagnosis	optional	not-verified		Implement decision semantics, tests and production evidence
-D004.ordering	hybrid	partial	public.tida_inquiries; dashboard/dashboard.mjs	Full order and AI consultation, scope, quote, payment, risk approval
+D004.ordering	hybrid	partial	public.tida_inquiries; public.tida_work_orders; db/oms-transitions.sql; src/service-planner.mjs	Full authenticated order and AI consultation, quote/scope acceptance, real execution evidence
 D004.approval	risk	not-verified		Implement decision semantics, tests and production evidence
 D004.delivery	dashboard	not-verified		Implement decision semantics, tests and production evidence
 D004.revision	scope	not-verified		Implement decision semantics, tests and production evidence
+D004.paymentProvider	Snippe.sh; credentials configured securely in Vercel; no unverified payments	blocked	db/snippe-reconciliation.sql; src/integrations/snippe.mjs; tests/snippe.test.mjs	Credentials, durable trusted webhook and intent persistence, real provider test; no transactions authorized
 DM01.model	both	not-verified		Implement decision semantics, tests and production evidence
 DM01.research	hybrid	not-verified		Implement decision semantics, tests and production evidence
 DM01.format	both	not-verified		Implement decision semantics, tests and production evidence

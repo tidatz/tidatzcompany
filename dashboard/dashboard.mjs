@@ -1,7 +1,7 @@
 import {config} from './config.mjs';
 import {createClient,resolvePane} from './api.mjs';
 const api=createClient(config), $=id=>document.getElementById(id);
-let lang='sw', account=null, businesses=[], selected='', services=[], founder=false, generation=0;
+let lang='sw', account=null, businesses=[], selected='', services=[], previews={}, founder=false, generation=0;
 const params=new URLSearchParams(location.search);
 try {lang=params.get('lang')==='en'?'en':params.get('lang')==='sw'?'sw':localStorage.getItem('lang')==='en'?'en':'sw';}catch{}
 const intent=['business','academy','income','idea','guidance'].includes(params.get('intent'))?params.get('intent'):'business';
@@ -16,7 +16,7 @@ $('language').onclick=()=>{lang=lang==='sw'?'en':'sw';try{localStorage.setItem('
 function renderCatalog(){
   const department=$('department').value, root=$('catalog');
   root.replaceChildren();const visible=services.filter(s=>!department||s.department===department);
-  for(const s of visible){const card=node('article',undefined,'service');card.append(node('small',s.department+' · '+s.id),node('strong',s.name),node('span',s.design_status==='review'?say('Muundo unasubiri idhini','Design awaiting approval'):say('Utekelezaji umezuiwa','Execution disabled'),'state'));root.append(card);}
+  for(const s of visible){const card=node('article',undefined,'service');card.append(node('small',s.department+' · '+s.id),node('strong',s.name),node('span',s.design_status==='review'?say('Muundo unasubiri idhini','Design awaiting approval'):say('Utekelezaji umezuiwa','Execution disabled'),'state'));if(Array.isArray(previews[s.id])){const details=node('details'),summary=node('summary',say('Muhtasari wa workflow','Workflow preview'));details.append(summary);const steps=node('ol');for(const step of previews[s.id])steps.append(node('li',step.title+(step.optional?' · '+say('Hiari','Optional'):'')));details.append(steps);card.append(details);}root.append(card);}
   if(services.length)$('catalog-status').textContent=say(visible.length+' huduma',visible.length+' services');
   const select=$('service-select'),current=select.value;select.replaceChildren();
   for(const s of services.filter(s=>s.design_status==='approved')){const opt=node('option',s.id+' · '+s.name);opt.value=s.id;select.append(opt);}
@@ -24,6 +24,7 @@ function renderCatalog(){
   setControls();
 }
 $('department').onchange=renderCatalog;
+async function loadPreviews(){try{const r=await fetch('/dashboard/service-workflows.json',{cache:'no-store'});if(!r.ok)throw Error('Preview unavailable');previews=await r.json();renderCatalog();}catch{previews={};}}
 async function loadCatalog(){try{const rows=await api.data('tida_service_catalog',{query:{select:'id,name,department,design_status,operational_status',order:'id.asc'}});if(!Array.isArray(rows)||rows.length!==30||rows.some(x=>x.operational_status!=='disabled'))throw new Error('Unexpected catalog status');services=rows;renderCatalog();}catch{services=[];$('catalog-status').textContent=say('Orodha haipatikani sasa. Hakuna huduma inayoweza kuagizwa.','Catalog unavailable. No service can be ordered.');renderCatalog();}}
 function setControls(){for(const id of ['contact-form','inquiry-form'])for(const el of $(id).elements)el.disabled=!account||!selected||(id==='inquiry-form'&&!services.some(s=>s.design_status==='approved'));}
 function setPane(pane){
@@ -46,16 +47,16 @@ async function loadBusinesses(preferred=selected){
 $('business-select').onchange=()=>{selected=businesses.some(b=>b.id===$('business-select').value)?$('business-select').value:'';setControls();loadBusinessRecords().catch(fail);};
 async function loadBusinessRecords(){
   const id=selected,version=generation;
-  $('contacts').replaceChildren();$('inquiries').replaceChildren();
+  $('contacts').replaceChildren();$('inquiries').replaceChildren();$('orders').replaceChildren();
   if(!id||!account)return;
   const query={business_id:'eq.'+id,order:'created_at.desc',limit:'100'};
-  const [contacts,inquiries]=await Promise.all([api.data('tida_contacts',{query:{...query,select:'id,name,email,stage'}}),api.data('tida_inquiries',{query:{...query,select:'id,service_id,summary,status'}})]);
+  const [contacts,inquiries,orders]=await Promise.all([api.data('tida_contacts',{query:{...query,select:'id,name,email,stage'}}),api.data('tida_inquiries',{query:{...query,select:'id,service_id,summary,status'}}),api.data('tida_work_orders',{query:{...query,select:'id,service_id,status,scope_version'}})]);
   if(version!==generation||id!==selected||!account)return;
   list('contacts',contacts,r=>[r.name,r.email,r.stage].filter(Boolean).join(' · '),async r=>{await api.data('tida_contacts',{method:'DELETE',query:{id:'eq.'+r.id,business_id:'eq.'+id}});await loadBusinessRecords();});
-  list('inquiries',inquiries,r=>r.service_id+' · '+r.summary+' · '+say('Imepokelewa','Received'));
+  list('inquiries',inquiries,r=>r.service_id+' · '+r.summary+' · '+say('Imepokelewa','Received'));list('orders',orders,r=>r.service_id+' · '+r.status+' · v'+r.scope_version);
 }
 async function loadGoals(){if(!account)return;const version=generation;const rows=await api.data('tida_academy_goals',{query:{select:'id,goal',order:'created_at.desc',limit:'100'}});if(version!==generation||!account)return;list('goals',rows,r=>r.goal,async r=>{await api.data('tida_academy_goals',{method:'DELETE',query:{id:'eq.'+r.id}});await loadGoals();});}
-async function loadFounder(){if(!account||!founder)return;const version=generation;const [rows,audit]=await Promise.all([api.data('tida_inquiries',{query:{select:'id,business_id,service_id,summary,created_at',order:'created_at.desc',limit:'100'}}),api.data('tida_audit_events',{query:{select:'action,resource,resource_id,created_at',order:'created_at.desc',limit:'100'}})]);if(version!==generation||!founder)return;list('founder-inquiries',rows,r=>r.service_id+' · '+r.summary+' · '+new Date(r.created_at).toLocaleString());list('audit',audit,r=>r.action+' · '+r.resource+' · '+new Date(r.created_at).toLocaleString());}
+async function loadFounder(){if(!account||!founder)return;const version=generation;const [rows,audit,orders]=await Promise.all([api.data('tida_inquiries',{query:{select:'id,business_id,service_id,summary,created_at',order:'created_at.desc',limit:'100'}}),api.data('tida_audit_events',{query:{select:'action,resource,resource_id,created_at',order:'created_at.desc',limit:'100'}}),api.data('tida_work_orders',{query:{select:'id,service_id,status,scope_version',order:'created_at.desc',limit:'100'}})]);if(version!==generation||!founder)return;list('founder-inquiries',rows,r=>r.service_id+' · '+r.summary+' · '+new Date(r.created_at).toLocaleString());list('founder-orders',orders,r=>r.service_id+' · '+r.status+' · v'+r.scope_version);list('audit',audit,r=>r.action+' · '+r.resource+' · '+new Date(r.created_at).toLocaleString());}
 busyForm('signin',async(input,form)=>{
   const user=await api.signIn(input.email,input.password);form.reset();generation++;account=user;
   try {
@@ -72,7 +73,7 @@ busyForm('signin',async(input,form)=>{
 });
 async function logout(){
   generation++;account=null;founder=false;selected='';businesses=[];
-  for(const id of ['contacts','inquiries','goals','founder-inquiries','audit','business-select'])$(id).replaceChildren();
+  for(const id of ['contacts','inquiries','goals','founder-inquiries','founder-orders','orders','audit','business-select'])$(id).replaceChildren();
   $('account').textContent='';$('auth').hidden=false;$('workspace').hidden=true;$('logout').hidden=true;$('founder-tab').hidden=true;
   for(const id of ['business-form','contact-form','inquiry-form','goal-form'])$(id).reset();
   setControls();await api.signOut();
@@ -82,4 +83,4 @@ busyForm('business-form',async(input,form)=>{const rows=await api.data('tida_bus
 busyForm('contact-form',async(input,form)=>{if(!selected)throw Error('No business');const rows=await api.data('tida_contacts',{method:'POST',body:{business_id:selected,name:input.name.trim(),email:input.email.trim(),stage:input.stage}});if(!rows?.[0]?.id)throw Error('Unverified save');form.reset();await loadBusinessRecords();notice('Mawasiliano yamehifadhiwa.','Contact saved.');});
 busyForm('inquiry-form',async(input,form)=>{if(!selected||!services.some(s=>s.id===input.service&&s.design_status==='approved'))throw Error('Unavailable');const rows=await api.data('tida_inquiries',{method:'POST',body:{business_id:selected,service_id:input.service,summary:input.summary.trim()}});if(!rows?.[0]?.id)throw Error('Unverified save');form.reset();await loadBusinessRecords();notice('Hitaji limehifadhiwa. Hakuna oda au malipo.','Interest recorded. No order or payment.');});
 busyForm('goal-form',async(input,form)=>{const rows=await api.data('tida_academy_goals',{method:'POST',body:{goal:input.goal.trim()}});if(!rows?.[0]?.id)throw Error('Unverified save');form.reset();await loadGoals();notice('Lengo limehifadhiwa.','Goal saved.');});
-translate();setControls();loadCatalog();
+translate();setControls();loadCatalog();loadPreviews();
