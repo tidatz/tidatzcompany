@@ -1,10 +1,23 @@
 -- Production-safe transactional regression: synthetic users and business records roll back.
 begin;
-insert into auth.users (id,email,email_confirmed_at)
-values ('00000000-0000-4000-8000-00000000a001','tida-test-a@example.invalid',now()),
-       ('00000000-0000-4000-8000-00000000b002','tida-test-b@example.invalid',now()),
-       ('00000000-0000-4000-8000-00000000c003','tida-test-c@example.invalid',null);
+insert into auth.users (id,email,email_confirmed_at,phone,phone_confirmed_at)
+values ('00000000-0000-4000-8000-00000000a001','tida-test-a@example.invalid',now(),'+255700000001',now()),
+       ('00000000-0000-4000-8000-00000000b002','tida-test-b@example.invalid',now(),'+255700000002',now()),
+       ('00000000-0000-4000-8000-00000000c003','tida-test-c@example.invalid',now(),null,null);
 insert into public.tida_founders(user_id) values ('00000000-0000-4000-8000-00000000b002');
+set local role authenticated;
+select set_config('request.jwt.claim.sub','00000000-0000-4000-8000-00000000a001',true),
+ set_config('request.jwt.claims','{"sub":"00000000-0000-4000-8000-00000000a001","aal":"aal1","is_anonymous":false}',true);
+do $$
+begin
+ begin
+  insert into public.tida_businesses(name) values('Must fail while SMS is not ready');
+  raise exception 'Readiness bypass';
+ exception when insufficient_privilege then null; end;
+end $$;
+reset role;
+-- Test-only readiness override inside this transaction; not persisted.
+update tida_private.auth_readiness set sms_verified=true,verified_at=now();
 set local role authenticated;
 select set_config('request.jwt.claim.sub','00000000-0000-4000-8000-00000000a001',true),
  set_config('request.jwt.claims','{"sub":"00000000-0000-4000-8000-00000000a001","aal":"aal1","is_anonymous":false}',true);
@@ -76,7 +89,7 @@ do $$
 begin
  begin
   insert into public.tida_businesses(name) values('Unverified');
-  raise exception 'Unverified writes allowed';
+  raise exception 'Unverified phone writes allowed';
  exception when insufficient_privilege then null; end;
 end $$;
 set local role anon;
@@ -90,4 +103,4 @@ begin
  exception when insufficient_privilege then null; end;
 end $$;
 rollback;
-select 'PASS: isolation, verification, founder MFA gate, audit, readiness, anonymous access; rolled back' as result;
+select 'PASS: SMS gate, isolation, phone verification, founder MFA gate, audit, readiness, anonymous access; rolled back' as result;

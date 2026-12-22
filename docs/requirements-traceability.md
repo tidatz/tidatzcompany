@@ -1,5 +1,5 @@
 # Master Blueprint traceability baseline
-This is a partial index; see docs/foundation-release.md for incremental release evidence. It is, not a complete transcription or acceptance certificate. Each requirement must be expanded against the original approved conversation before release. No service is operationally verified.
+This is a partial index; see docs/foundation-release.md for incremental release evidence. It is not a complete transcription or acceptance certificate. The 981 recorded decision leaves are expanded in docs/decision-matrix.tsv from docs/approved-decisions.json. Detailed acceptance criteria and evidence still need implementation-level verification. No service is operationally verified.
 
 | ID | Scope | Implementation evidence | Acceptance outstanding |
 |---|---|---|---|
@@ -24,9 +24,9 @@ This is a partial index; see docs/foundation-release.md for incremental release 
 | TS04 | Web applications, modular features, adaptive tenancy and auth | catalog only | application delivery and security |
 | TS05 | Custom software, deterministic logic, controlled migration | catalog only | migration, licensing, acceptance |
 | TS06 | Business management systems, unified data, strict accounting, training | catalog only | modules, financial and stock integrity |
-| TS07 | Website maintenance, backup restore, monitoring and rollback | catalog only | exact approved decisions recovery; restore tests |
-| TS08 | Performance optimization, comparable measurements, regression | catalog only | exact approved decisions recovery; performance tests |
-| TS09 | API integration | catalog only | exact approved decisions recovery; integration tests |
+| TS07 | Website maintenance, backup restore, monitoring and rollback | catalog only | decision values recorded; restore tests |
+| TS08 | Performance optimization, comparable measurements, regression | catalog only | decision values recorded; performance tests |
+| TS09 | API integration | catalog only | decision values recorded; integration tests |
 | TS10 | Security audit, strict authorization, bounded tests, remediation | catalog only | scope, evidence, recovery and specialist gates |
 | BC00 | Shared creative engine, brand knowledge, asset governance | None | creative workflow and rights |
 | BC01 | Brand strategy, evidence, approved positioning | catalog only | research and approval |

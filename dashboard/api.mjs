@@ -22,7 +22,7 @@ export function createClient({url,key,fetcher=fetch}) {
     token=result.access_token;
     try{
       const verified=await request('/auth/v1/user',{authenticated:true});
-      if(!verified?.id||!verified?.email_confirmed_at||verified.is_anonymous===true)throw new Error('Email confirmation required');
+      if(!verified?.id||!verified?.phone_confirmed_at||!verified?.email||verified.is_anonymous===true)throw new Error('Phone confirmation required');
       user=verified;return {id:user.id,email:user.email};
     }catch(error){token=null;user=null;throw error;}
   }
