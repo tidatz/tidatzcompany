@@ -1,7 +1,7 @@
 name: Master Blueprint CI
 on:
   push:
-    branches: ['implementation/**']
+    branches: ['implementation/**', main]
   pull_request:
     branches: [main]
 permissions:
@@ -13,4 +13,4 @@ jobs:
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - run: node --version
-      - run: node --test tests/service-catalog.test.mjs tests/service-workflow.test.mjs
+      - run: node --test tests/*.test.mjs

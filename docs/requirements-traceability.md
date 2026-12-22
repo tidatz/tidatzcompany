@@ -1,12 +1,12 @@
 # Master Blueprint traceability baseline
-This is a partial index, not a complete transcription or acceptance certificate. Each requirement must be expanded against the original approved conversation before release. No service is operationally verified.
+This is a partial index; see docs/foundation-release.md for incremental release evidence. It is, not a complete transcription or acceptance certificate. Each requirement must be expanded against the original approved conversation before release. No service is operationally verified.
 
 | ID | Scope | Implementation evidence | Acceptance outstanding |
 |---|---|---|---|
-| D001 | Technology and digital marketing company; business solutions and academy; internal AI OMS | Existing website, not reverified | identity and bilingual regression |
-| D002 | One verified account, two free dashboards, intent landing, multiple isolated businesses, separate founder access | None | auth, isolation, role and navigation tests |
-| D003 | Seven departments; on-demand, managed, custom and academy models | src/service-catalog.mjs (three departments only) | remaining catalog and commercial models |
-| D004 | Readiness, optional diagnosis, hybrid ordering, risk approval, dashboard delivery, scope revisions | src/service-catalog.mjs; src/service-workflow.mjs; unit tests | trusted evidence, persistence, payment, approvals, recovery, E2E |
+| D001 | Technology and digital marketing company; business solutions and academy; internal AI OMS | Existing public website retained; dashboard links and bilingual workspace | public production smoke test |
+| D002 | One verified account, two free dashboards, intent landing, multiple isolated businesses, separate founder access | db/foundation.sql, dashboard/, database isolation regression; login API tests | SMS provider and phone-auth decision; real account/MFA E2E |
+| D003 | Seven departments; on-demand, managed, custom and academy models | src/service-catalog.mjs + 30 database catalog rows (three departments only) | remaining catalog and commercial models |
+| D004 | Readiness, optional diagnosis, hybrid ordering, risk approval, dashboard delivery, scope revisions | catalog and workflow rules; customer interest persistence and audit; unit and DB tests | trusted evidence, persistence, payment, approvals, recovery, E2E |
 | DM01 | Strategy, hybrid research, tiered, dashboard/document, optional execution | catalog only | strategy deliverables and verified research |
 | DM02 | Social management, delegated/OAuth, bounded publishing/community, packages | catalog only | integrations, approval, reports |
 | DM03 | Meta ads, direct billing, bounded optimization, adaptive tracking | catalog only | authorized launch, spend and conversion verification |
