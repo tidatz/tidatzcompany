@@ -57,25 +57,34 @@ async function loadBusinessRecords(){
 }
 async function loadGoals(){if(!account)return;const version=generation;const rows=await api.data('tida_academy_goals',{query:{select:'id,goal',order:'created_at.desc',limit:'100'}});if(version!==generation||!account)return;list('goals',rows,r=>r.goal,async r=>{await api.data('tida_academy_goals',{method:'DELETE',query:{id:'eq.'+r.id}});await loadGoals();});}
 async function loadFounder(){if(!account||!founder)return;const version=generation;const [rows,audit,orders]=await Promise.all([api.data('tida_inquiries',{query:{select:'id,business_id,service_id,summary,created_at',order:'created_at.desc',limit:'100'}}),api.data('tida_audit_events',{query:{select:'action,resource,resource_id,created_at',order:'created_at.desc',limit:'100'}}),api.data('tida_work_orders',{query:{select:'id,service_id,status,scope_version',order:'created_at.desc',limit:'100'}})]);if(version!==generation||!founder)return;list('founder-inquiries',rows,r=>r.service_id+' · '+r.summary+' · '+new Date(r.created_at).toLocaleString());list('founder-orders',orders,r=>r.service_id+' · '+r.status+' · v'+r.scope_version);list('audit',audit,r=>r.action+' · '+r.resource+' · '+new Date(r.created_at).toLocaleString());}
-busyForm('signin',async(input,form)=>{
-  const user=await api.signIn(input.email,input.password);form.reset();generation++;account=user;
+async function openWorkspace(user){
+  if(user.phoneVerified!==true)throw Error('Phone not verified');
+  generation++;account=user;
   try {
     const profile=await api.data('tida_profiles',{query:{select:'intent,language',user_id:'eq.'+user.id}});
     if(!profile.length)await api.data('tida_profiles',{method:'POST',body:{intent,language:lang}});
     const roles=await api.data('tida_founders',{query:{select:'user_id',user_id:'eq.'+user.id}});
     founder=roles.length===1;
     $('account').textContent=user.email;$('founder-tab').hidden=!founder;
-    $('auth').hidden=true;$('workspace').hidden=false;$('logout').hidden=false;
+    $('auth').hidden=true;$('phone-area').hidden=true;$('workspace').hidden=false;$('logout').hidden=false;
     setPane(resolvePane(params.has('intent')?intent:(profile[0]?.intent||intent)));
     await loadBusinesses();
     notice('Umeingia.','Signed in.');
   }catch(error){await logout();throw error;}
+}
+function phoneChallenge(){ $('signin').hidden=true;$('signup-area').hidden=true;$('phone-area').hidden=false;$('phone-form').hidden=false;$('otp-form').hidden=true;$('logout').hidden=false;notice('Thibitisha namba yako kabla ya kufungua dashboard.','Verify your phone before accessing your dashboard.');}
+busyForm('signin',async(input,form)=>{
+  const user=config.smsOnboardingEnabled===true?await api.startSignIn(input.email,input.password):await api.signIn(input.email,input.password);
+  form.reset();if(user.phoneVerified===true)await openWorkspace(user);else phoneChallenge();
 });
+busyForm('signup',async(input,form)=>{const user=await api.startSignup(input.email,input.password);form.reset();if(user.phoneVerified===true)await openWorkspace(user);else phoneChallenge();});
+busyForm('phone-form',async(input,form)=>{await api.requestPhoneOtp(input.phone.trim());form.reset();form.hidden=true;$('otp-form').hidden=false;notice('Ombi la OTP limekubaliwa. Angalia simu yako.','OTP request accepted. Check your phone.');});
+busyForm('otp-form',async(input,form)=>{const user=await api.confirmPhoneOtp(input.otp);form.reset();await openWorkspace(user);});
 async function logout(){
   generation++;account=null;founder=false;selected='';businesses=[];
   for(const id of ['contacts','inquiries','goals','founder-inquiries','founder-orders','orders','audit','business-select'])$(id).replaceChildren();
-  $('account').textContent='';$('auth').hidden=false;$('workspace').hidden=true;$('logout').hidden=true;$('founder-tab').hidden=true;
-  for(const id of ['business-form','contact-form','inquiry-form','goal-form'])$(id).reset();
+  $('account').textContent='';$('auth').hidden=false;$('signin').hidden=false;$('signup-area').hidden=config.smsOnboardingEnabled!==true;$('phone-area').hidden=true;$('otp-form').hidden=true;$('workspace').hidden=true;$('logout').hidden=true;$('founder-tab').hidden=true;
+  for(const id of ['business-form','contact-form','inquiry-form','goal-form','signup','phone-form','otp-form'])$(id).reset();
   setControls();await api.signOut();
 }
 $('logout').onclick=async()=>{try{await logout();notice('Umetoka.','Signed out.');}catch{notice('Kikao cha kifaa hiki kimefutwa.','This device session has been cleared.');}};
@@ -83,4 +92,4 @@ busyForm('business-form',async(input,form)=>{const rows=await api.data('tida_bus
 busyForm('contact-form',async(input,form)=>{if(!selected)throw Error('No business');const rows=await api.data('tida_contacts',{method:'POST',body:{business_id:selected,name:input.name.trim(),email:input.email.trim(),stage:input.stage}});if(!rows?.[0]?.id)throw Error('Unverified save');form.reset();await loadBusinessRecords();notice('Mawasiliano yamehifadhiwa.','Contact saved.');});
 busyForm('inquiry-form',async(input,form)=>{if(!selected||!services.some(s=>s.id===input.service&&s.design_status==='approved'))throw Error('Unavailable');const rows=await api.data('tida_inquiries',{method:'POST',body:{business_id:selected,service_id:input.service,summary:input.summary.trim()}});if(!rows?.[0]?.id)throw Error('Unverified save');form.reset();await loadBusinessRecords();notice('Hitaji limehifadhiwa. Hakuna oda au malipo.','Interest recorded. No order or payment.');});
 busyForm('goal-form',async(input,form)=>{const rows=await api.data('tida_academy_goals',{method:'POST',body:{goal:input.goal.trim()}});if(!rows?.[0]?.id)throw Error('Unverified save');form.reset();await loadGoals();notice('Lengo limehifadhiwa.','Goal saved.');});
-translate();setControls();loadCatalog();loadPreviews();
+$('signin-fields').disabled=config.smsOnboardingEnabled!==true;$('signup-area').hidden=config.smsOnboardingEnabled!==true;translate();setControls();loadCatalog();loadPreviews();

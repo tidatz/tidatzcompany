@@ -3,11 +3,11 @@ D001.choice	E	not-verified		Implement decision semantics, tests and production e
 D001.identity	TIDA TZ remains the existing technology and digital marketing company serving businesses and providing practical training	partial	index.html; dashboard/index.html	Public production smoke test; full content/accessibility regression
 D001.operations	AI-operated OMS; customers have dashboards; no conventional staff workflow	locked	db/oms-foundation.sql; db/oms-transitions.sql; src/oms-policy.mjs; src/service-planner.mjs	AI provider, live worker, actual service integrations, artifact and recovery evidence
 D001.aiProvider	none yet; prepare execution engines without activation	locked	db/foundation.sql; db/oms-foundation.sql	User instructed no AI activation; verify provider and bounded budget before execution
-D002.registration	instant	blocked	db/sms-auth-gate.sql; dashboard/index.html	Configure and verify SMS, secure signup/recovery
+D002.registration	instant	blocked	db/sms-auth-gate.sql; dashboard/index.html; dashboard/api.mjs; tests/sms-onboarding.test.mjs	Configure and verify SMS, secure recovery and real signup
 D002.landing	intent	partial	index.html; dashboard/api.mjs; tests/dashboard-api.test.mjs	Authenticated end-to-end flow after SMS readiness
 D002.businesses	multiple	partial	db/foundation.sql; db/foundation-regression.sql; dashboard/dashboard.mjs	Production authenticated browser CRUD and role/tenant tests
 D002.activation	free	partial	dashboard/index.html; execution lock	Production account access verified; no charge for dashboard
-D002.authenticationAmendment	email + password, then phone SMS OTP; Bulk SMS provider pending	blocked	db/sms-auth-gate.sql; db/foundation-regression.sql	Provider; phone confirmations; real SMS OTP; secure recovery; Founder MFA
+D002.authenticationAmendment	email + password, then phone SMS OTP; Bulk SMS provider pending	blocked	db/sms-auth-gate.sql; db/foundation-regression.sql; tests/sms-onboarding.test.mjs	Provider; phone confirmations; real SMS OTP; secure recovery; Founder MFA
 D002.dashboard	one account, two dashboards	partial	dashboard/index.html; dashboard/dashboard.mjs	Authenticated Business/Academy switching; actual Academy content not implemented
 D003.portfolio.marketing	true	partial	src/service-catalog.mjs; public.tida_service_catalog	Complete commercial and execution models and service acceptance
 D003.portfolio.technology	true	partial	src/service-catalog.mjs; public.tida_service_catalog	Complete commercial and execution models and service acceptance
