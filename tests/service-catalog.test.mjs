@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {catalog,readinessGates,assessReadiness} from '../src/service-catalog.mjs';
+const evidence=()=>Object.fromEntries(readinessGates.map(g=>[g,{verified:true,reference:'test-fixture:'+g}]));
+test('30 unique services, disabled by default',()=>{assert.equal(catalog.length,30);assert.equal(new Set(catalog.map(s=>s.id)).size,30);assert.ok(catalog.every(s=>s.operationalStatus==='disabled'));});
+test('29 approved designs and BC10 pending',()=>{assert.equal(catalog.filter(s=>s.designStatus==='approved').length,29);assert.equal(catalog.find(s=>s.id==='BC10').designStatus,'review');});
+test('missing evidence fails closed',()=>{assert.equal(assessReadiness('DM01',null),false);for(const g of readinessGates){const e=evidence();delete e[g];assert.equal(assessReadiness('DM01',e),false);}});
+test('unverified or empty evidence fails',()=>{for(const g of readinessGates){const e=evidence();e[g].verified=false;assert.equal(assessReadiness('DM01',e),false);e[g]={verified:true,reference:' '};assert.equal(assessReadiness('DM01',e),false);}});
+test('unknown and pending services fail even with evidence',()=>{assert.equal(assessReadiness('BC10',evidence()),false);assert.equal(assessReadiness('unknown',evidence()),false);});
+test('complete fixture passes assessment without activating service',()=>{assert.equal(assessReadiness('DM01',evidence()),true);assert.equal(catalog.find(s=>s.id==='DM01').operationalStatus,'disabled');});
