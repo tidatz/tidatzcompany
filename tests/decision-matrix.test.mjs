@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {buildMatrix,toTSV} from '../src/decision-matrix.mjs';
 test('traceability preserves every recorded decision with unique stable IDs',()=>{
- const rows=buildMatrix();assert.equal(rows.length,981);assert.equal(new Set(rows.map(r=>r.id)).size,981);
+ const rows=buildMatrix();assert.equal(rows.length,983);assert.equal(new Set(rows.map(r=>r.id)).size,983);
  assert.ok(rows.every(r=>r.status&&r.acceptance));
  assert.equal(rows.find(r=>r.id==='DM03.payment').value,'direct');
  assert.equal(rows.find(r=>r.id==='DM04.payment').value,'both');

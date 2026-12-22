@@ -1,8 +1,8 @@
 {
-"D001":{"choice":"E","identity":"TIDA TZ remains the existing technology and digital marketing company serving businesses and providing practical training","operations":"AI-operated OMS; customers have dashboards; no conventional staff workflow"},
+"D001":{"choice":"E","identity":"TIDA TZ remains the existing technology and digital marketing company serving businesses and providing practical training","operations":"AI-operated OMS; customers have dashboards; no conventional staff workflow","aiProvider":"none yet; prepare execution engines without activation"},
 "D002":{"registration":"instant","landing":"intent","businesses":"multiple","activation":"free","authenticationAmendment":"email + password, then phone SMS OTP; Bulk SMS provider pending","dashboard":"one account, two dashboards"},
 "D003":{"portfolio":{"marketing":true,"technology":true,"creative":true,"automation":true,"consulting":true,"management":true,"academy":true},"delivery":"all"},
-"D004":{"catalog":"readiness","diagnosis":"optional","ordering":"hybrid","approval":"risk","delivery":"dashboard","revision":"scope"},
+"D004":{"catalog":"readiness","diagnosis":"optional","ordering":"hybrid","approval":"risk","delivery":"dashboard","revision":"scope","paymentProvider":"Snippe.sh; credentials configured securely in Vercel; no unverified payments"},
 "DM01":{"model":"both","research":"hybrid","format":"both","pricing":"tiered","execution":"optional"},
 "DM02":{"model":"both","accounts":"both","approval":"hybrid","community":"limited","content":"hybrid","reporting":"both","ads":"separate","limits":"package"},
 "DM03":{"model":"both","ownership":"both","payment":"direct","approval":"risk","optimization":"bounded","creative":"hybrid","tracking":"adaptive","reporting":"both","leads":"both","guarantee":"both"},

@@ -1,0 +1,588 @@
+{
+  "DM01": [
+    {
+      "title": "Research market and audience",
+      "optional": false
+    },
+    {
+      "title": "Build strategy alternatives and objectives",
+      "optional": false
+    },
+    {
+      "title": "Validate strategy and claims",
+      "optional": false
+    },
+    {
+      "title": "Begin explicitly commissioned execution",
+      "optional": true
+    }
+  ],
+  "DM02": [
+    {
+      "title": "Audit accounts and brand knowledge",
+      "optional": false
+    },
+    {
+      "title": "Plan content, schedule and community limits",
+      "optional": false
+    },
+    {
+      "title": "Prepare content assets",
+      "optional": false
+    },
+    {
+      "title": "Review brand and platform fit",
+      "optional": false
+    },
+    {
+      "title": "Publish approved content",
+      "optional": true
+    },
+    {
+      "title": "Respond within authorized community rules",
+      "optional": true
+    }
+  ],
+  "DM03": [
+    {
+      "title": "Assess campaign readiness",
+      "optional": false
+    },
+    {
+      "title": "Create Meta campaign plan",
+      "optional": false
+    },
+    {
+      "title": "Produce approved ad assets",
+      "optional": false
+    },
+    {
+      "title": "Verify campaign and tracking",
+      "optional": false
+    },
+    {
+      "title": "Launch or optimize within approved limits",
+      "optional": true
+    }
+  ],
+  "DM04": [
+    {
+      "title": "Assess search, shopping and landing readiness",
+      "optional": false
+    },
+    {
+      "title": "Develop campaigns, negative keywords and bidding bounds",
+      "optional": false
+    },
+    {
+      "title": "Review landing, ads and merchant eligibility",
+      "optional": false
+    },
+    {
+      "title": "Launch approved Google Ads campaign",
+      "optional": true
+    }
+  ],
+  "DM05": [
+    {
+      "title": "Assess region, account and creative readiness",
+      "optional": false
+    },
+    {
+      "title": "Plan video hooks and bounded testing",
+      "optional": false
+    },
+    {
+      "title": "Produce campaign video variants",
+      "optional": false
+    },
+    {
+      "title": "Review video claims and platform constraints",
+      "optional": false
+    },
+    {
+      "title": "Launch or refresh approved TikTok Ads",
+      "optional": true
+    }
+  ],
+  "DM06": [
+    {
+      "title": "Audit site and search baseline",
+      "optional": false
+    },
+    {
+      "title": "Prioritize technical, content and authority work",
+      "optional": false
+    },
+    {
+      "title": "Review evidence and implementation risk",
+      "optional": false
+    },
+    {
+      "title": "Apply separately authorized SEO changes",
+      "optional": true
+    }
+  ],
+  "DM07": [
+    {
+      "title": "Research audiences and content gaps",
+      "optional": false
+    },
+    {
+      "title": "Build content strategy and editorial calendar",
+      "optional": false
+    },
+    {
+      "title": "Prepare content assets and variants",
+      "optional": false
+    },
+    {
+      "title": "Verify facts, licensing and brand consistency",
+      "optional": false
+    },
+    {
+      "title": "Distribute approved content",
+      "optional": true
+    }
+  ],
+  "DM08": [
+    {
+      "title": "Check sender, contacts and consent",
+      "optional": false
+    },
+    {
+      "title": "Plan campaigns and lifecycle automation",
+      "optional": false
+    },
+    {
+      "title": "Prepare email copy and templates",
+      "optional": false
+    },
+    {
+      "title": "Validate sender setup and workflows",
+      "optional": false
+    },
+    {
+      "title": "Send approved messages",
+      "optional": true
+    }
+  ],
+  "DM09": [
+    {
+      "title": "Check WhatsApp platform and commerce readiness",
+      "optional": false
+    },
+    {
+      "title": "Plan modular assistant and commerce workflows",
+      "optional": false
+    },
+    {
+      "title": "Verify consent, commerce and escalation",
+      "optional": false
+    },
+    {
+      "title": "Run authorized WhatsApp campaign",
+      "optional": true
+    }
+  ],
+  "DM10": [
+    {
+      "title": "Measure conversion baseline and behavior",
+      "optional": false
+    },
+    {
+      "title": "Design evidence-prioritized experiments",
+      "optional": false
+    },
+    {
+      "title": "Prepare conversion variants",
+      "optional": false
+    },
+    {
+      "title": "Validate tracking and variants",
+      "optional": false
+    },
+    {
+      "title": "Activate bounded experiment",
+      "optional": true
+    }
+  ],
+  "TS01": [
+    {
+      "title": "Discover business and website requirements",
+      "optional": false
+    },
+    {
+      "title": "Plan information architecture, technology and design",
+      "optional": false
+    },
+    {
+      "title": "Build site and editable content",
+      "optional": false
+    },
+    {
+      "title": "Verify functional, accessibility, SEO and security checks",
+      "optional": false
+    },
+    {
+      "title": "Publish approved site",
+      "optional": true
+    }
+  ],
+  "TS02": [
+    {
+      "title": "Assess offer, audience and funnel",
+      "optional": false
+    },
+    {
+      "title": "Plan landing/funnel and tracking",
+      "optional": false
+    },
+    {
+      "title": "Build landing pages and variants",
+      "optional": false
+    },
+    {
+      "title": "Verify conversion path, tracking and ethics",
+      "optional": false
+    },
+    {
+      "title": "Publish approved funnel",
+      "optional": true
+    }
+  ],
+  "TS03": [
+    {
+      "title": "Assess product, checkout and fulfillment operations",
+      "optional": false
+    },
+    {
+      "title": "Design commerce modules and permissions",
+      "optional": false
+    },
+    {
+      "title": "Build commerce solution",
+      "optional": false
+    },
+    {
+      "title": "Validate security, stock, payments and fulfillment",
+      "optional": false
+    },
+    {
+      "title": "Release approved commerce system",
+      "optional": true
+    }
+  ],
+  "TS04": [
+    {
+      "title": "Analyze requirements and tenancy",
+      "optional": false
+    },
+    {
+      "title": "Design adaptive application architecture",
+      "optional": false
+    },
+    {
+      "title": "Implement modular application",
+      "optional": false
+    },
+    {
+      "title": "Verify tenancy, security and acceptance",
+      "optional": false
+    },
+    {
+      "title": "Release approved application",
+      "optional": true
+    }
+  ],
+  "TS05": [
+    {
+      "title": "Perform deep requirements and build/buy analysis",
+      "optional": false
+    },
+    {
+      "title": "Design deterministic business logic and architecture",
+      "optional": false
+    },
+    {
+      "title": "Build or modernize eligible solution",
+      "optional": false
+    },
+    {
+      "title": "Validate logic, migration and high-risk review",
+      "optional": false
+    },
+    {
+      "title": "Controlled delivery or migration",
+      "optional": true
+    }
+  ],
+  "TS06": [
+    {
+      "title": "Map business processes and records",
+      "optional": false
+    },
+    {
+      "title": "Design modular CRM/POS/ERP and finance rules",
+      "optional": false
+    },
+    {
+      "title": "Configure or build approved modules",
+      "optional": false
+    },
+    {
+      "title": "Validate accounting, stock, data isolation and training",
+      "optional": false
+    },
+    {
+      "title": "Pilot and roll out verified system",
+      "optional": true
+    }
+  ],
+  "TS07": [
+    {
+      "title": "Assess site and infrastructure health",
+      "optional": false
+    },
+    {
+      "title": "Plan monitoring, backup and update policy",
+      "optional": false
+    },
+    {
+      "title": "Verify recoverability and update readiness",
+      "optional": false
+    },
+    {
+      "title": "Apply controlled maintenance updates",
+      "optional": true
+    }
+  ],
+  "TS08": [
+    {
+      "title": "Measure frontend/backend performance baseline",
+      "optional": false
+    },
+    {
+      "title": "Prioritize evidence-driven optimization",
+      "optional": false
+    },
+    {
+      "title": "Verify improvements without regression",
+      "optional": false
+    },
+    {
+      "title": "Deploy controlled performance optimization",
+      "optional": true
+    }
+  ],
+  "TS09": [
+    {
+      "title": "Assess providers and data flow",
+      "optional": false
+    },
+    {
+      "title": "Design connectors, webhooks and sync reliability",
+      "optional": false
+    },
+    {
+      "title": "Build or configure reusable connector",
+      "optional": false
+    },
+    {
+      "title": "Verify signed events, reconciliation and fallback",
+      "optional": false
+    },
+    {
+      "title": "Activate approved integration",
+      "optional": true
+    }
+  ],
+  "TS10": [
+    {
+      "title": "Establish written test authorization and threat model",
+      "optional": false
+    },
+    {
+      "title": "Plan security and technical audit",
+      "optional": false
+    },
+    {
+      "title": "Review verified findings and remediation evidence",
+      "optional": false
+    },
+    {
+      "title": "Apply approved remediation",
+      "optional": true
+    }
+  ],
+  "BC01": [
+    {
+      "title": "Research brand, audience and competition",
+      "optional": false
+    },
+    {
+      "title": "Develop brand DNA and positioning alternatives",
+      "optional": false
+    },
+    {
+      "title": "Validate strategy and customer choice",
+      "optional": false
+    }
+  ],
+  "BC02": [
+    {
+      "title": "Review strategy and identity needs",
+      "optional": false
+    },
+    {
+      "title": "Propose visual and verbal directions",
+      "optional": false
+    },
+    {
+      "title": "Prepare responsive identity and design tokens",
+      "optional": false
+    },
+    {
+      "title": "Review responsive, accessible and licensed identity",
+      "optional": false
+    }
+  ],
+  "BC03": [
+    {
+      "title": "Research brand symbolism and similarity",
+      "optional": false
+    },
+    {
+      "title": "Prepare distinct concept directions",
+      "optional": false
+    },
+    {
+      "title": "Produce genuine vector and mono masters",
+      "optional": false
+    },
+    {
+      "title": "Verify originality and usable masters",
+      "optional": false
+    }
+  ],
+  "BC04": [
+    {
+      "title": "Collect brand, message and format requirements",
+      "optional": false
+    },
+    {
+      "title": "Create structured layered composition",
+      "optional": false
+    },
+    {
+      "title": "Produce required print/digital assets",
+      "optional": false
+    },
+    {
+      "title": "Check brand, facts, licensing and accessibility",
+      "optional": false
+    }
+  ],
+  "BC05": [
+    {
+      "title": "Check platforms, campaign and objectives",
+      "optional": false
+    },
+    {
+      "title": "Create static/carousel and motion concepts",
+      "optional": false
+    },
+    {
+      "title": "Export platform-specific variants",
+      "optional": false
+    },
+    {
+      "title": "Validate platform, brand and claims",
+      "optional": false
+    },
+    {
+      "title": "Distribute approved designs",
+      "optional": true
+    }
+  ],
+  "BC06": [
+    {
+      "title": "Collect knowledge, audience and evidence",
+      "optional": false
+    },
+    {
+      "title": "Write and revise approved formats",
+      "optional": false
+    },
+    {
+      "title": "Verify factual accuracy, originality and natural language",
+      "optional": false
+    },
+    {
+      "title": "Distribute authorized copy",
+      "optional": true
+    }
+  ],
+  "BC07": [
+    {
+      "title": "Study offer economics and objections",
+      "optional": false
+    },
+    {
+      "title": "Develop ethical offers and sales funnel copy",
+      "optional": false
+    },
+    {
+      "title": "Validate claims, offer economics and attribution",
+      "optional": false
+    },
+    {
+      "title": "Publish authorized sales copy",
+      "optional": true
+    }
+  ],
+  "BC08": [
+    {
+      "title": "Assess purpose, references and permissions",
+      "optional": false
+    },
+    {
+      "title": "Build structured scripts, storyboard and scenes",
+      "optional": false
+    },
+    {
+      "title": "Produce multi-track video and language variants",
+      "optional": false
+    },
+    {
+      "title": "Verify authenticity, continuity and output quality",
+      "optional": false
+    },
+    {
+      "title": "Publish approved video",
+      "optional": true
+    }
+  ],
+  "BC09": [
+    {
+      "title": "Verify SKU identity and reference material",
+      "optional": false
+    },
+    {
+      "title": "Plan controlled studio, packaging and ecommerce visuals",
+      "optional": false
+    },
+    {
+      "title": "Produce product assets and eligible 3D/360/AR variants",
+      "optional": false
+    },
+    {
+      "title": "Verify accuracy, rights and packaging requirements",
+      "optional": false
+    },
+    {
+      "title": "Distribute approved product assets",
+      "optional": true
+    }
+  ]
+}

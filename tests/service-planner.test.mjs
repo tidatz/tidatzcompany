@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {compileServicePlan,plannedServices} from '../src/service-planner.mjs';
+import {catalog} from '../src/service-catalog.mjs';
+const base={businessId:'test-fixture-business',scopeReference:'fixture:scope',scopeVersion:1,deliveryModel:'on-demand',budgetMinor:0,currency:'TZS'};
+test('all 29 approved services have discrete planned workflows; BC10 stays pending',()=>{assert.equal(plannedServices.length,29);assert.deepEqual([...plannedServices].sort(),catalog.filter(s=>s.designStatus==='approved').map(s=>s.id).sort());for(const id of plannedServices){const p=compileServicePlan({...base,serviceId:id});assert.equal(p.activationAllowed,false);assert.ok(p.tasks.every(t=>t.executionAllowed===false&&t.status==='planned'&&t.evidence.length));assert.ok(p.tasks.find(t=>t.key==='final-qa'));assert.equal(new Set(p.tasks.map(t=>t.key)).size,p.tasks.length);assert.ok(p.tasks.every((t,i)=>i===0?t.dependsOn.length===0:t.dependsOn[0]===p.tasks[i-1].key));}assert.throws(()=>compileServicePlan({...base,serviceId:'BC10'}));});
+test('external work never silently enters scope; explicit option remains gated',()=>{const p=compileServicePlan({...base,serviceId:'DM03'});assert.ok(!p.tasks.some(t=>t.action==='ad_change'));const withLaunch=compileServicePlan({...base,serviceId:'DM03',optionalTasks:['launch']});const launch=withLaunch.tasks.find(t=>t.key==='launch');assert.equal(launch.approvalRequired,true);assert.equal(launch.executionAllowed,false);assert.throws(()=>compileServicePlan({...base,serviceId:'DM03',optionalTasks:['random']}));});
+test('scope and budget mandatory, no implicit charges',()=>{for(const change of [{budgetMinor:-1},{scopeVersion:0},{scopeReference:''},{currency:'?'},{deliveryModel:'invalid'}])assert.throws(()=>compileServicePlan({...base,serviceId:'TS01',...change}));});
+import {readFileSync} from 'node:fs';
+import {workflowPreviews} from '../src/service-planner.mjs';
+test('public workflow previews precisely match registered plans and omit BC10',()=>{const preview=JSON.parse(readFileSync(new URL('../dashboard/service-workflows.json',import.meta.url),'utf8'));assert.deepEqual(preview,workflowPreviews());assert.equal(Object.keys(preview).length,29);assert.equal(preview.BC10,undefined);assert.ok(Object.values(preview).flat().every(t=>Object.keys(t).length===2));});
