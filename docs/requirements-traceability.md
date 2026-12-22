@@ -1,0 +1,49 @@
+# Master Blueprint traceability baseline
+This is a partial index, not a complete transcription or acceptance certificate. Each requirement must be expanded against the original approved conversation before release. No service is operationally verified.
+
+| ID | Scope | Implementation evidence | Acceptance outstanding |
+|---|---|---|---|
+| D001 | Technology and digital marketing company; business solutions and academy; internal AI OMS | Existing website, not reverified | identity and bilingual regression |
+| D002 | One verified account, two free dashboards, intent landing, multiple isolated businesses, separate founder access | None | auth, isolation, role and navigation tests |
+| D003 | Seven departments; on-demand, managed, custom and academy models | src/service-catalog.mjs (three departments only) | remaining catalog and commercial models |
+| D004 | Readiness, optional diagnosis, hybrid ordering, risk approval, dashboard delivery, scope revisions | src/service-catalog.mjs; src/service-workflow.mjs; unit tests | trusted evidence, persistence, payment, approvals, recovery, E2E |
+| DM01 | Strategy, hybrid research, tiered, dashboard/document, optional execution | catalog only | strategy deliverables and verified research |
+| DM02 | Social management, delegated/OAuth, bounded publishing/community, packages | catalog only | integrations, approval, reports |
+| DM03 | Meta ads, direct billing, bounded optimization, adaptive tracking | catalog only | authorized launch, spend and conversion verification |
+| DM04 | Google ads, both billing models, landing readiness, bounded bidding | catalog only | provider, tracking, billing reconciliation |
+| DM05 | TikTok ads, bounded creative testing, optional Spark | catalog only | regional eligibility, API, tracking |
+| DM06 | SEO audit, implementation, ethical authority, adaptive reporting | catalog only | crawl, QA, authorized changes |
+| DM07 | Shared content engine, hybrid production, multilingual, rights | catalog only | production, licensing, distribution |
+| DM08 | Email, strict consent, sender authentication, suppression | catalog only | provider, deliverability, opt-out tests |
+| DM09 | WhatsApp official platform, consent, commerce, escalation | catalog only | official API, templates, payment verification |
+| DM10 | CRO, evidence prioritization, bounded experiments, no dark patterns | catalog only | experiment and tracking validation |
+| TS00 | Shared software engineering OS, adaptive SDLC, risk approvals | None | engineering, deployment, security and handover gates |
+| TS01 | Business websites, customer domains, adaptive CMS, basic SEO | catalog only | website delivery and ownership |
+| TS02 | Landing pages, funnels, conversion tracking, ethical design | catalog only | publishing and conversion QA |
+| TS03 | Commerce, inventory, checkout, verified settlement and fulfillment | catalog only | transaction and isolation tests |
+| TS04 | Web applications, modular features, adaptive tenancy and auth | catalog only | application delivery and security |
+| TS05 | Custom software, deterministic logic, controlled migration | catalog only | migration, licensing, acceptance |
+| TS06 | Business management systems, unified data, strict accounting, training | catalog only | modules, financial and stock integrity |
+| TS07 | Website maintenance, backup restore, monitoring and rollback | catalog only | exact approved decisions recovery; restore tests |
+| TS08 | Performance optimization, comparable measurements, regression | catalog only | exact approved decisions recovery; performance tests |
+| TS09 | API integration | catalog only | exact approved decisions recovery; integration tests |
+| TS10 | Security audit, strict authorization, bounded tests, remediation | catalog only | scope, evidence, recovery and specialist gates |
+| BC00 | Shared creative engine, brand knowledge, asset governance | None | creative workflow and rights |
+| BC01 | Brand strategy, evidence, approved positioning | catalog only | research and approval |
+| BC02 | Brand identity, tokens, accessible typography, licensing | catalog only | identity asset validation |
+| BC03 | Logo design, genuine vector masters, rights and variants | catalog only | vector and similarity checks |
+| BC04 | Graphic design, editable layers, print preflight, bulk limits | catalog only | exports and editing tests |
+| BC05 | Social designs, platform specs, shared calendar | catalog only | platform and creative QA |
+| BC06 | Copywriting, verified facts, localization, versioned editor | catalog only | factual and rights verification |
+| BC07 | Sales copy, evidence, ethical offer engineering | catalog only | commercial approvals and claim checks |
+| BC08 | Video, structured timeline, consent, continuity and export | catalog only | rendering, rights and cost tests |
+| BC09 | Product creative, verified SKU identity, packaging and rights | catalog only | identity accuracy and production QA |
+| BC10 | Living brand governance, versioned rules and tokens | catalog only; design approval not recorded | approval and all implementation gates |
+
+## Release policy
+- No client-supplied evidence may authorize privileged actions.
+- No secrets or customer records in this public repository.
+- No provider or paid plan selected implicitly.
+- All services remain disabled until trusted evidence and founder authorization exist.
+- D005–D008 and detailed remaining departments are not complete designs.
+- CI success alone is not production acceptance.
