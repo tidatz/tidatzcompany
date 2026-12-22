@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {canTransition,statuses} from '../src/service-workflow.mjs';
+const a={authorized:true};
+test('reject unknown states and unauthorized actors',()=>{assert.equal(canTransition('unknown','Submitted',a),false);assert.equal(canTransition('Draft','Submitted'),false);});
+test('reject skipped stages',()=>assert.equal(canTransition('Draft','Delivered',a),false));
+test('payment requires verification',()=>{assert.equal(canTransition('Awaiting Payment','Payment Verified',a),false);assert.equal(canTransition('Awaiting Payment','Payment Verified',{...a,paymentVerified:true}),true);});
+test('queue requires readiness agreement and payment',()=>{const c={...a,serviceReady:true,agreementVerified:true,paymentVerified:true};assert.equal(canTransition('Payment Verified','Queued',c),true);for(const k of ['serviceReady','agreementVerified','paymentVerified'])assert.equal(canTransition('Payment Verified','Queued',{...c,[k]:false}),false);});
+test('delivery requires QA and verified artifact',()=>{const c={...a,qualityPassed:true,deliverableVerified:true,approvalRequired:true};assert.equal(canTransition('Quality Review','Delivered',c),false);assert.equal(canTransition('Awaiting Approval','Delivered',{...c,approvalVerified:true}),true);assert.equal(canTransition('Quality Review','Delivered',{...c,approvalVerified:true,qualityPassed:false}),false);});
+test('completion requires acceptance',()=>{assert.equal(canTransition('Delivered','Completed',a),false);assert.equal(canTransition('Delivered','Completed',{...a,acceptanceVerified:true}),true);});
+test('refund and recovery remain disabled',()=>{assert.ok(statuses.includes('Refunded'));assert.equal(canTransition('Blocked','Queued',a),false);assert.equal(canTransition('Completed','Refunded',a),false);});
