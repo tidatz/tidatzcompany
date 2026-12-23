@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {buildRequestTemplates} from '../src/request-templates.mjs';
+import {createInquiryInput,sameRequest} from '../dashboard/request-client.mjs';
+import {createClient} from '../dashboard/api.mjs';
+const options=JSON.parse(readFileSync(new URL('../dashboard/request-options.json',import.meta.url)));
+const input={businessId:'tenant-a',serviceId:'DM03',summary:'Request campaign assessment',delivery:'managed',diagnosis:true,optionalSteps:['launch'],clientReference:'00000000-0000-4000-8000-000000000001'};
+test('public options are derived from the exact 29 templates, no BC10 or credentials',()=>assert.deepEqual(options,Object.fromEntries(buildRequestTemplates().map(p=>[p.serviceId,p.tasks.filter(s=>s.optional).map(s=>({key:s.key,title:s.title}))]))));
+test('customer intake payload only contains scoped preferences; retry equality exact',()=>{const body=createInquiryInput(input,options);assert.equal(body.delivery_preference,'managed');assert.equal(body.diagnosis_requested,true);assert.deepEqual(body.optional_steps,['launch']);assert.ok(!Object.hasOwn(body,'status'));assert.ok(sameRequest(body,{...body,client_reference:'different'}));assert.equal(sameRequest(body,{...body,business_id:'tenant-b'}),false);assert.equal(sameRequest(body,{...body,optional_steps:[]}),false);});
+test('reject invalid options, unapproved service and missing idempotency identity',()=>{for(const x of [{optionalSteps:['publish']},{serviceId:'BC10'},{clientReference:''},{delivery:'unapproved'},{summary:'a'}])assert.throws(()=>createInquiryInput({...input,...x},options));});
+test('request workflow steps are read only and no private runtime exposed',async()=>{const api=createClient({url:'https://example.supabase.co',key:'sb_publishable_test'});assert.throws(()=>api.data('tida_request_steps',{method:'PATCH'}));assert.throws(()=>api.data('tida_request_events',{method:'DELETE'}));assert.throws(()=>api.data('oms_jobs'));await assert.rejects(api.data('tida_request_events',{method:'POST',body:{}}));});

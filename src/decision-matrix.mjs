@@ -2,17 +2,18 @@ import {readFileSync} from 'node:fs';
 const decisions=JSON.parse(readFileSync(new URL('../docs/approved-decisions.json',import.meta.url)));
 const foundation={
  'D001.identity':['partial','index.html; dashboard/index.html','Public production smoke test; full content/accessibility regression'],
- 'D001.operations':['locked','db/oms-foundation.sql; db/oms-transitions.sql; src/oms-policy.mjs; src/service-planner.mjs','AI provider, live worker, actual service integrations, artifact and recovery evidence'],
+ 'D001.operations':['locked','db/oms-foundation.sql; db/oms-transitions.sql; db/runtime-settlement.sql; db/request-workflows.sql; src/oms-policy.mjs; src/service-planner.mjs','AI provider, live worker, actual service integrations, artifact and recovery evidence'],
  'D001.aiProvider':['locked','db/foundation.sql; db/oms-foundation.sql','User instructed no AI activation; verify provider and bounded budget before execution'],
- 'D004.paymentProvider':['blocked','db/snippe-reconciliation.sql; src/integrations/snippe.mjs; tests/snippe.test.mjs','Credentials, durable trusted webhook and intent persistence, real provider test; no transactions authorized'],
+ 'D004.paymentProvider':['blocked','db/snippe-reconciliation.sql; db/payment-intents.sql; src/integrations/snippe.mjs; tests/snippe.test.mjs','Credentials, authorized runtime/endpoint and real provider test; no transactions authorized'],
  'D002.registration':['blocked','db/sms-auth-gate.sql; dashboard/index.html; dashboard/api.mjs; tests/sms-onboarding.test.mjs','Configure and verify SMS, secure recovery and real signup'],
- 'D002.authenticationAmendment':['blocked','db/sms-auth-gate.sql; db/foundation-regression.sql; tests/sms-onboarding.test.mjs','Provider; phone confirmations; real SMS OTP; secure recovery; Founder MFA'],
+ 'D002.authenticationAmendment':['blocked','db/sms-auth-gate.sql; db/sms-runtime.sql; api/sms-hook.mjs; db/sms-runtime-regression.sql; tests/ehub-sms.test.mjs; tests/sms-onboarding.test.mjs','eHub credentials, Sender ID and hook configuration; capped SMS approval; actual phone OTP; secure recovery; Founder MFA'],
  'D002.landing':['partial','index.html; dashboard/api.mjs; tests/dashboard-api.test.mjs','Authenticated end-to-end flow after SMS readiness'],
  'D002.businesses':['partial','db/foundation.sql; db/foundation-regression.sql; dashboard/dashboard.mjs','Production authenticated browser CRUD and role/tenant tests'],
  'D002.activation':['partial','dashboard/index.html; execution lock','Production account access verified; no charge for dashboard'],
  'D002.dashboard':['partial','dashboard/index.html; dashboard/dashboard.mjs','Authenticated Business/Academy switching; actual Academy content not implemented'],
  'D004.catalog':['partial','src/service-catalog.mjs; db/foundation.sql; tests/service-catalog.test.mjs; db/foundation-regression.sql','Trusted per-service evidence, pricing, founder activation and end-to-end readiness'],
- 'D004.ordering':['partial','public.tida_inquiries; public.tida_work_orders; db/oms-transitions.sql; src/service-planner.mjs','Full authenticated order and AI consultation, quote/scope acceptance, real execution evidence'],
+ 'D004.diagnosis':['partial','db/request-workflows.sql; dashboard/index.html; dashboard/request-client.mjs','Actual diagnostic engine and verified recommendations require AI/provider and evidence'],
+ 'D004.ordering':['partial','public.tida_inquiries; public.tida_work_orders; db/request-workflows.sql; db/request-regression.sql; dashboard/request-client.mjs; db/oms-transitions.sql; src/service-planner.mjs','Authenticated browser onboarding and request verification; AI diagnosis, quote/scope acceptance, real execution evidence'],
 };
 function walk(obj,prefix=''){return Object.entries(obj).flatMap(([k,v])=>v!==null&&typeof v==='object'?walk(v,prefix+k+'.'):[[prefix+k,v]]);}
 export function buildMatrix(){return walk(decisions).map(([id,value])=>{

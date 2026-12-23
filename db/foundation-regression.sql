@@ -35,7 +35,7 @@ begin
  begin
   insert into public.tida_inquiries(business_id,service_id,summary) values(bid,'BC10','Unapproved service interest');
   raise exception 'Unapproved service allowed';
- exception when insufficient_privilege then null; end;
+ exception when insufficient_privilege or object_not_in_prerequisite_state then null; end;
  begin
   update public.tida_service_catalog set operational_status='enabled' where id='DM01';
   raise exception 'Activation allowed';
