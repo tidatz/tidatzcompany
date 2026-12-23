@@ -44,3 +44,14 @@ test('master architecture workspaces cover operational and reserved routes witho
  assert.match(html,/id="knowledge-form" hidden/);
  assert.match(html,/id="connection-form" hidden/);
 });
+
+test('commercial navigation hides internal operations from public guests and retains private routes',async()=>{
+ const {dashboardNavigation,isPublicDashboardPage}=await import('../dashboard/navigation.mjs');
+ assert.deepEqual(dashboardNavigation('business'),{primary:['overview','services'],secondary:[]});
+ assert.deepEqual(dashboardNavigation('academy'),{primary:['overview','learning'],secondary:[]});
+ assert.deepEqual(dashboardNavigation('founder'),{primary:[],secondary:[]});
+ const business=dashboardNavigation('business',{account:true});assert.deepEqual(business.primary,['overview','services','projects','deliverables','billing']);
+ for(const path of ['crm','brand','integrations','reports','approvals','businesses'])assert.ok(business.secondary.includes(path));
+ assert.equal(isPublicDashboardPage('business','services'),true);assert.equal(isPublicDashboardPage('academy','learning'),true);assert.equal(isPublicDashboardPage('founder','overview'),false);assert.equal(isPublicDashboardPage('business','projects'),false);
+ assert.match(html,/id="visitor-workspace"[^>]* hidden/);
+});

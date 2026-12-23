@@ -22,3 +22,13 @@ export function routeURL(view,section,intent,lang){
 export function canWrite({account,selected,requiresBusiness=false,smsReady}){
  return smsReady===true&&account?.phoneVerified===true&&(!requiresBusiness||Boolean(selected));
 }
+
+// Compact presentation only: legacy routes stay available, permissions are unchanged.
+export const primarySections=Object.freeze({business:['overview','services','projects','deliverables','billing'],academy:['overview','learning','lesson','progress','certificates'],founder:['overview','inquiries','orders','customers','cost']});
+export function dashboardNavigation(view,{account=false}={}){
+ if(!Object.hasOwn(primarySections,view))return {primary:[],secondary:[]};
+ if(!account)return {primary:view==='business'?['overview','services']:view==='academy'?['overview','learning']:[],secondary:[]};
+ const primary=primarySections[view];
+ return {primary,secondary:sections[view].filter(s=>!primary.includes(s)&&!['marketing','technology','creative'].includes(s))};
+}
+export function isPublicDashboardPage(view,section){return (view==='business'&&section==='services')||(view==='academy'&&section==='learning');}
