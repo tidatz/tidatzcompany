@@ -1,5 +1,5 @@
 // Only a publishable key belongs in this browser client. Tokens are held in memory.
-const methods=Object.freeze({tida_service_catalog:['GET'],tida_profiles:['GET','POST','PATCH'],tida_businesses:['GET','POST','PATCH'],tida_contacts:['GET','POST','PATCH','DELETE'],tida_inquiries:['GET','POST'],tida_academy_goals:['GET','POST','DELETE'],tida_founders:['GET'],tida_audit_events:['GET'],tida_work_orders:['GET'],tida_order_approvals:['GET'],tida_order_deliverables:['GET'],tida_request_steps:['GET'],tida_request_events:['GET','POST']});
+const methods=Object.freeze({tida_service_catalog:['GET'],tida_profiles:['GET','POST','PATCH'],tida_businesses:['GET','POST','PATCH'],tida_contacts:['GET','POST','PATCH','DELETE'],tida_inquiries:['GET','POST'],tida_academy_goals:['GET','POST','DELETE'],tida_founders:['GET'],tida_audit_events:['GET'],tida_work_orders:['GET'],tida_order_approvals:['GET'],tida_order_deliverables:['GET'],tida_request_steps:['GET'],tida_request_events:['GET','POST'],tida_knowledge_items:['GET','POST'],tida_connection_requests:['GET','POST'],tida_delivery_feedback:['GET','POST']});
 export function createClient({url,key,fetcher=fetch,smsOnboardingEnabled=false}) {
   if (!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(url) || !key.startsWith('sb_publishable_')) throw new Error('Invalid public configuration');
   let token=null, user=null, pendingPhone=null;
@@ -66,6 +66,7 @@ export function createClient({url,key,fetcher=fetch,smsOnboardingEnabled=false})
     const encoded=new URLSearchParams(query).toString();
     return request('/rest/v1/'+table+(encoded?'?'+encoded:''),{method,body,authenticated:table!=='tida_service_catalog',prefer:method==='GET'?undefined:'return=representation'});
   }
-  return Object.freeze({signIn,startSignIn,startSignup,requestPhoneOtp,confirmPhoneOtp,signOut,data});
+  async function founderSnapshot(){if(!phoneVerified(user))throw Error("Verified phone required");return request("/rest/v1/rpc/tida_founder_snapshot",{method:"POST",body:{},authenticated:true});}
+  return Object.freeze({founderSnapshot,signIn,startSignIn,startSignup,requestPhoneOtp,confirmPhoneOtp,signOut,data});
 }
 export function resolvePane(intent){return ['academy','income'].includes(intent)?'academy':'business';}

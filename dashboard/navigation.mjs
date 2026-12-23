@@ -1,8 +1,8 @@
 export const sections=Object.freeze({
  account:['sign-in'],
- business:['overview','businesses','crm','services','projects','deliverables','billing'],
- academy:['overview','goals','learning'],
- founder:['overview','inquiries','orders','audit']
+ business:['overview','crm','services','projects','approvals','deliverables','brand','integrations','reports','billing','businesses','marketing','technology','creative'],
+ academy:['overview','learning','lesson','progress','certificates','goals'],
+ founder:['overview','readiness','queue','customers','inquiries','orders','risk','quality','cost','providers','audit','policies']
 });
 export function resolveRoute(search,{founder=false,account=false}={}){
  const p=new URLSearchParams(search);

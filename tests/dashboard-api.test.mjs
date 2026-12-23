@@ -11,3 +11,14 @@ test('phone-unconfirmed session clears token',async()=>{const {client}=setup([{a
 test('intent selects Academy or Business; cannot select founder by URL',()=>{assert.equal(resolvePane('academy'),'academy');assert.equal(resolvePane('income'),'academy');assert.equal(resolvePane('founder'),'business');assert.equal(resolvePane('guidance'),'business');});
 
 test('orders, Founder and audit cannot be mutated by browser client',()=>{const {client}=setup();for(const table of ['tida_work_orders','tida_founders','tida_audit_events'])assert.throws(()=>client.data(table,{method:'POST',body:{}}));});
+test('new private workspaces deny unauthenticated access and Founder snapshot',async()=>{
+ const {client,calls}=setup();
+ for(const table of ['tida_knowledge_items','tida_connection_requests','tida_delivery_feedback'])await assert.rejects(client.data(table));
+ await assert.rejects(client.founderSnapshot());assert.equal(calls.length,0);
+});
+test('workspace records are append-only; founder snapshot uses authenticated RPC',async()=>{
+ const {client,calls}=setup([{access_token:'test-access'},{id:'u',email:'u@example.invalid',phone:'+255700000001',phone_confirmed_at:'2026-12-23'}, {execution:{enabled:false}}]);
+ await client.signIn('u@example.invalid','test-password');
+ for(const t of ['tida_knowledge_items','tida_connection_requests','tida_delivery_feedback'])for(const method of ['PATCH','DELETE'])assert.throws(()=>client.data(t,{method}));
+ await client.founderSnapshot();assert.equal(calls.at(-1).u,url+'/rest/v1/rpc/tida_founder_snapshot');assert.equal(calls.at(-1).o.headers.Authorization,'Bearer test-access');
+});

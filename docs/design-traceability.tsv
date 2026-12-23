@@ -1,0 +1,993 @@
+id	module	ui_surface	checkpoint	design_status
+D001.choice	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+D001.identity	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+D001.operations	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+D001.aiProvider	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+D002.registration	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+D002.landing	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+D002.businesses	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+D002.activation	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+D002.authenticationAmendment	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+D002.dashboard	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+D003.portfolio.marketing	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+D003.portfolio.technology	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+D003.portfolio.creative	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+D003.portfolio.automation	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+D003.portfolio.consulting	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+D003.portfolio.management	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+D003.portfolio.academy	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+D003.delivery	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+D004.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+D004.diagnosis	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+D004.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+D004.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+D004.delivery	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+D004.revision	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+D004.paymentProvider	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM01.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM01.research	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+DM01.format	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM01.pricing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM01.execution	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+DM02.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM02.accounts	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+DM02.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+DM02.community	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM02.content	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+DM02.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+DM02.ads	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM02.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM03.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM03.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM03.payment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM03.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+DM03.optimization	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM03.creative	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+DM03.tracking	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM03.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+DM03.leads	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+DM03.guarantee	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM04.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM04.campaigns	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM04.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM04.payment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM04.landing	Campaign & CRM	Marketing workspace • landing page QA	Pre-launch landing readiness	Mapped; design review required
+DM04.tracking	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM04.bidding	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM04.keywords	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM04.merchant	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM04.guarantee	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM05.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM05.availability	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM05.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM05.payment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM05.creative	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+DM05.production	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+DM05.testing	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM05.spark	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM05.refresh	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM05.tracking	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM05.guarantee	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM06.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM06.availability	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM06.websites	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+DM06.implementation	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+DM06.audit	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+DM06.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+DM06.content	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+DM06.local	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM06.authority	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+DM06.aiSearch	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM06.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+DM06.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM06.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM07.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM07.availability	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM07.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+DM07.production	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+DM07.formats	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM07.strategy	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+DM07.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+DM07.distribution	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+DM07.repurposing	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+DM07.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM07.languages	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+DM07.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM07.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+DM07.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM08.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM08.availability	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM08.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+DM08.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM08.billing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM08.contacts	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+DM08.consent	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+DM08.emailTypes	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM08.automation	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+DM08.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+DM08.production	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+DM08.domain	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+DM08.testing	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM08.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM08.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+DM08.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM09.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM09.availability	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM09.platform	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+DM09.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+DM09.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM09.billing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM09.assistant	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+DM09.commerce	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+DM09.consent	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+DM09.campaigns	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM09.automation	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+DM09.escalation	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; verify exact pair if not specified
+DM09.production	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+DM09.languages	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+DM09.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM09.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+DM09.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM10.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM10.availability	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM10.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+DM10.channels	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM10.implementation	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+DM10.research	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+DM10.tracking	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM10.testing	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM10.traffic	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+DM10.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+DM10.prioritization	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+DM10.production	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+DM10.ethics	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+DM10.billing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+DM10.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+DM10.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+DM10.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+TS00.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS00.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS00.technology	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS00.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS00.hosting	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS00.billing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+TS00.development	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS00.design	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+TS00.delivery	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS00.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS00.quality	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS00.maintenance	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS00.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS00.availability	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS00.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+TS00.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+TS01.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS01.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS01.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS01.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS01.design	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+TS01.content	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+TS01.management	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS01.domain	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS01.hosting	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS01.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS01.seo	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+TS01.analytics	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+TS01.crm	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS01.languages	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+TS01.payment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS01.maintenance	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS01.quality	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS01.handover	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS01.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+TS02.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS02.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS02.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS02.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS02.funnels	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+TS02.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS02.research	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+TS02.design	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+TS02.content	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+TS02.conversion	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+TS02.tracking	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+TS02.crm	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS02.testing	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+TS02.optimization	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+TS02.publishing	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+TS02.ethics	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS02.management	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS02.quality	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS02.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+TS02.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+TS03.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS03.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS03.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS03.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS03.businessTypes	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS03.technology	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS03.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS03.design	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+TS03.content	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+TS03.checkout	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS03.accounts	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+TS03.payments	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS03.settlement	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+TS03.inventory	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS03.fulfillment	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS03.delivery	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+TS03.marketplace	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS03.automation	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS03.marketing	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+TS03.management	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS03.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS03.security	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS03.refunds	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS03.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS03.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+TS03.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+TS04.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS04.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS04.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS04.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS04.technology	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS04.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS04.requirements	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS04.applications	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+TS04.delivery	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS04.tenancy	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS04.design	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+TS04.authentication	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+TS04.permissions	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS04.features	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS04.realtime	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS04.offline	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS04.monetization	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS04.payments	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS04.ai	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS04.development	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS04.environments	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS04.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS04.quality	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS04.progress	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS04.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS04.hosting	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS04.maintenance	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS04.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS04.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+TS04.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+TS05.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS05.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS05.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS05.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS05.solution	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS05.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS05.analysis	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+TS05.requirements	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS05.categories	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS05.technology	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS05.complexity	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS05.logic	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS05.design	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+TS05.offline	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS05.distribution	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+TS05.integrations	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS05.ai	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS05.modernization	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS05.development	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS05.environments	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS05.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS05.quality	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS05.progress	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS05.migration	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS05.highrisk	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS05.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS05.licensing	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS05.hosting	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS05.billing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS05.maintenance	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS05.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS05.value	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+TS05.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+TS05.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+TS06.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS06.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS06.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS06.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.solution	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.modules	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.industries	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS06.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS06.diagnosis	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS06.processes	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.organization	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.data	Engineering & Systems	Technology workspace • data architecture / migration	Data integrity and access	Mapped; design review required
+TS06.crm	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.pos	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.inventory	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.finance	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.accounting	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.procurement	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.hrm	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.erp	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.automation	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS06.intelligence	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.integrations	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.offline	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.technology	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.permissions	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS06.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS06.migration	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.implementation	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.training	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.management	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS06.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS06.hosting	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS06.billing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS06.compliance	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS06.quality	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS06.progress	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS06.maintenance	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS06.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS06.value	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+TS06.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+TS06.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+TS07.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS07.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS07.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS07.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS07.websites	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS07.technology	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS07.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS07.assessment	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+TS07.access	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS07.maintenance	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS07.monitoring	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS07.frequency	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+TS07.functionality	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS07.backups	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS07.retention	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS07.recovery	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS07.updates	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS07.environments	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS07.deployment	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS07.incidents	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS07.severity	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS07.emergency	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS07.security	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS07.performance	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS07.infrastructure	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS07.content	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+TS07.automation	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS07.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS07.escalation	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; verify exact pair if not specified
+TS07.management	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS07.warranty	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS07.hosting	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS07.billing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS07.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS07.quality	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS07.progress	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS07.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+TS07.support	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS07.offboarding	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS07.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+TS08.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS08.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS08.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS08.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS08.websites	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS08.technology	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS08.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS08.assessment	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+TS08.access	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS08.baseline	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+TS08.measurement	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+TS08.targets	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+TS08.frontend	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS08.mobile	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS08.media	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+TS08.backend	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS08.database	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS08.integrity	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS08.caching	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS08.cdn	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS08.infrastructure	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS08.cost	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS08.scalability	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS08.loadtesting	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS08.thirdparty	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS08.implementation	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS08.environments	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS08.deployment	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS08.automation	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS08.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS08.regression	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS08.business	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; verify exact pair if not specified
+TS08.management	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS08.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS08.billing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS08.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS08.quality	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS08.progress	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS08.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+TS08.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+TS09.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS09.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS09.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS09.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS09.systems	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS09.technology	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS09.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS09.assessment	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+TS09.providers	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS09.connectors	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS09.authentication	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+TS09.credentials	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS09.permissions	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS09.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+TS09.payments	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS09.financial	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS09.settlement	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+TS09.webhooks	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS09.idempotency	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS09.events	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS09.synchronization	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS09.data	Engineering & Systems	Technology workspace • data architecture / migration	Data integrity and access	Mapped; design review required
+TS09.conflicts	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS09.ai	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS09.tools	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS09.customapi	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS09.versioning	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS09.reliability	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS09.fallback	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS09.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS09.cost	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS09.automation	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS09.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS09.environments	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS09.activation	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+TS09.monitoring	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS09.escalation	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; verify exact pair if not specified
+TS09.management	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS09.licensing	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS09.billing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS09.scope	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS09.quality	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS09.progress	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS09.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+TS09.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+TS10.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS10.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS10.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS10.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS10.systems	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS10.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS10.assessment	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+TS10.authorization	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS10.testing	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+TS10.threatmodel	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS10.frontend	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS10.backend	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS10.database	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS10.identity	Creative Studio & Asset Library	Creative workspace • identity / SKU reference	Reference fidelity and approval	Mapped; design review required
+TS10.permissions	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS10.api	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS10.financial	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS10.ai	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS10.supplychain	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS10.technical	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS10.risk	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS10.evidence	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+TS10.remediation	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; verify exact pair if not specified
+TS10.environments	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS10.deployment	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+TS10.monitoring	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS10.incidents	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS10.emergency	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS10.recovery	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS10.privacy	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS10.compliance	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS10.automation	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS10.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS10.escalation	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; verify exact pair if not specified
+TS10.specialists	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS10.management	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+TS10.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS10.retention	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS10.billing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS10.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+TS10.quality	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS10.progress	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+TS10.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+TS10.residual	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+TS10.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+BC00.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC00.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC00.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+BC00.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC00.customers	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+BC00.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC00.research	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC00.brand	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC00.strategy	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC00.production	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC00.formats	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC00.design	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+BC00.direction	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC00.languages	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC00.assets	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC00.sources	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC00.consistency	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC00.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC00.revisions	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC00.repurposing	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC00.distribution	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+BC00.tools	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC00.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC00.licensing	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC00.consent	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC00.ethics	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC00.automation	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC00.cost	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC00.billing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC00.quality	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC00.progress	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC00.management	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+BC00.specialists	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC00.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+BC00.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+BC01.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC01.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC01.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC01.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+BC01.customers	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+BC01.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC01.maturity	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC01.discovery	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC01.research	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC01.evidence	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC01.audit	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC01.audience	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC01.competition	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC01.dna	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC01.positioning	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC01.differentiation	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC01.value	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC01.personality	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC01.messaging	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC01.naming	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC01.brandArchitecture	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC01.rebranding	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+BC01.experience	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC01.measurement	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC01.knowledge	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC01.integration	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+BC01.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC01.automation	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC01.tools	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC01.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC01.management	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+BC01.implementation	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+BC01.billing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC01.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC01.quality	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC01.progress	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC01.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+BC01.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+BC02.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC02.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC02.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC02.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+BC02.customers	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+BC02.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC02.strategy	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC02.audit	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC02.direction	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC02.identity	Creative Studio & Asset Library	Creative workspace • identity / SKU reference	Reference fidelity and approval	Mapped; design review required
+BC02.colors	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC02.accessibility	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC02.typography	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC02.logos	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC02.visual	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC02.imagery	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC02.verbal	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC02.motion	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC02.sonic	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC02.applications	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+BC02.responsive	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC02.tokens	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC02.production	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC02.design	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+BC02.formats	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC02.assets	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC02.sources	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC02.licensing	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC02.originality	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC02.rebranding	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+BC02.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC02.automation	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC02.tools	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC02.management	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+BC02.billing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC02.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC02.quality	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC02.progress	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC02.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+BC02.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+BC03.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC03.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC03.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC03.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+BC03.customers	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+BC03.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC03.strategy	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC03.research	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC03.types	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC03.symbolism	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC03.concepts	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC03.direction	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC03.design	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+BC03.production	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC03.vector	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC03.geometry	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC03.typography	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC03.colors	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC03.responsive	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC03.monochrome	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC03.applications	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+BC03.mockups	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC03.animation	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC03.originality	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC03.trademark	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC03.licensing	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC03.redesign	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC03.assets	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC03.formats	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC03.sources	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC03.guidelines	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC03.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC03.automation	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC03.tools	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC03.billing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC03.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC03.quality	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC03.progress	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC03.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+BC03.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+BC04.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC04.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC04.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC04.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+BC04.customers	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+BC04.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC04.research	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC04.strategy	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC04.direction	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC04.production	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC04.design	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+BC04.editor	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+BC04.layers	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC04.layout	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC04.typography	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC04.copy	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC04.facts	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC04.imagery	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC04.processing	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC04.vector	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC04.formats	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC04.responsive	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC04.print	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC04.fulfillment	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+BC04.templates	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC04.bulk	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC04.data	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC04.brand	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC04.accessibility	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC04.originality	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC04.licensing	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC04.consent	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC04.assets	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC04.sources	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC04.revisions	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC04.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC04.automation	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC04.distribution	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+BC04.tools	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC04.management	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+BC04.billing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC04.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC04.quality	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC04.progress	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC04.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+BC04.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+BC04.foundationReview	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC05.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC05.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC05.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC05.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+BC05.customers	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+BC05.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC05.platforms	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC05.specifications	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC05.strategy	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC05.objectives	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC05.audience	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC05.production	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC05.design	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+BC05.editor	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+BC05.formats	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC05.carousel	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC05.motion	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC05.copy	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC05.imagery	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC05.brand	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC05.templates	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC05.repurposing	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC05.campaigns	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC05.organicPaid	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+BC05.testing	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC05.learning	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC05.calendar	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC05.recurring	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC05.bulk	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC05.facts	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC05.accessibility	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC05.licensing	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC05.consent	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC05.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC05.automation	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC05.distribution	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+BC05.assets	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC05.sources	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC05.revisions	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC05.tools	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC05.management	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+BC05.billing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC05.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC05.quality	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC05.progress	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC05.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+BC05.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+BC06.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC06.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC06.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC06.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+BC06.customers	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+BC06.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC06.knowledge	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC06.research	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC06.evidence	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC06.audience	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC06.awareness	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC06.strategy	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC06.frameworks	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC06.mafia	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC06.voice	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC06.terminology	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC06.formats	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC06.production	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC06.editor	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+BC06.editing	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC06.languages	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC06.localization	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+BC06.humanization	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC06.storytelling	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC06.seo	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC06.repurposing	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC06.variants	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC06.testing	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC06.recurring	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC06.bulk	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC06.audit	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC06.facts	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC06.originality	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC06.licensing	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC06.privacy	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC06.ethics	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC06.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC06.automation	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC06.distribution	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+BC06.assets	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC06.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC06.tools	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC06.management	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+BC06.specialists	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC06.billing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC06.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC06.quality	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC06.progress	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC06.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+BC06.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+BC07.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC07.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC07.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC07.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+BC07.customers	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+BC07.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC07.knowledge	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC07.research	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC07.voice	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC07.audience	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC07.awareness	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC07.psychology	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC07.frameworks	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC07.mafia	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC07.offers	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; verify exact pair if not specified
+BC07.economics	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC07.pricing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC07.differentiation	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC07.benefits	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC07.proof	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC07.objections	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC07.headlines	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC07.formats	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC07.storytelling	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC07.funnels	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC07.channels	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC07.production	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC07.editor	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+BC07.revisions	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC07.languages	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC07.variants	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC07.testing	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC07.attribution	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC07.learning	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC07.recurring	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC07.bulk	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC07.audit	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC07.facts	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC07.ethics	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC07.licensing	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC07.privacy	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC07.compliance	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC07.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC07.automation	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC07.distribution	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+BC07.assets	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC07.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC07.tools	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC07.management	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+BC07.specialists	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC07.billing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC07.performance	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+BC07.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC07.quality	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC07.progress	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC07.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+BC07.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+BC08.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC08.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC08.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC08.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+BC08.customers	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+BC08.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC08.production	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.external	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.research	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC08.strategy	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC08.direction	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.scripts	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.storyboards	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.scenes	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.cinematography	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.characters	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.products	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.presenters	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.animation	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.voice	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.cloning	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.audio	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.languages	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.localization	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+BC08.captions	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.editor	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+BC08.timeline	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.revisions	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC08.formats	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC08.adaptation	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.repurposing	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.assets	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.sources	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.providers	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC08.rendering	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.storage	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC08.cost	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC08.retries	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC08.recurring	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC08.bulk	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC08.facts	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC08.authenticity	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC08.licensing	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC08.consent	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC08.compliance	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC08.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC08.automation	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC08.distribution	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+BC08.testing	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC08.learning	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC08.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC08.management	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+BC08.specialists	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC08.billing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC08.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC08.quality	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC08.progress	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC08.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+BC08.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+BC09.360	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.inherit	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC09.catalog	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC09.model	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC09.architecture	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+BC09.customers	Company & Account	Account • business switcher • Academy	Identity and tenant context	Mapped; design review required
+BC09.ordering	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC09.knowledge	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC09.references	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC09.variants	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.research	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC09.strategy	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC09.direction	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.production	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.external	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.processing	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.visualization	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.identity	Creative Studio & Asset Library	Creative workspace • identity / SKU reference	Reference fidelity and approval	Mapped; design review required
+BC09.studio	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.color	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.retouching	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.concepts	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.3d	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.ar	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.packaging	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.structure	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.labels	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.dielines	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.compliance	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC09.print	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.fulfillment	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+BC09.ecommerce	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; design review required
+BC09.campaigns	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC09.copy	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.editor	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; verify exact pair if not specified
+BC09.layers	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.templates	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.bulk	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC09.recurring	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC09.formats	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC09.adaptation	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.assets	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.sources	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.revisions	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC09.facts	Knowledge & Strategy	Business knowledge • research • strategy brief	Discovery and approved brief	Mapped; design review required
+BC09.accessibility	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC09.originality	Creative Studio & Asset Library	Creative workspace • editor • assets • review	Versioned production and rights/format QA	Mapped; design review required
+BC09.licensing	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC09.consent	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC09.approval	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC09.automation	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC09.distribution	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+BC09.testing	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC09.learning	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; design review required
+BC09.tools	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC09.cost	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC09.retries	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC09.ownership	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC09.management	Engineering & Systems	Technology workspace • requirements • staging • release • handover	Design/build/test/controlled release	Mapped; verify exact pair if not specified
+BC09.specialists	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC09.billing	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC09.limits	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; design review required
+BC09.quality	Security, Consent & Risk	Approval center • Security • audit • evidence • release checks	Policy evaluation before effect	Mapped; design review required
+BC09.progress	AI OMS & Provider Governance	Founder • orchestration • cost • providers • observability	Gate, execute, verify, settle and recover	Mapped; design review required
+BC09.reporting	Campaign & CRM	Marketing workspace • CRM • calendar • analytics	Campaign plan, permission and measurement	Mapped; verify exact pair if not specified
+BC09.commitment	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Mapped; verify exact pair if not specified
+BC10.designApproval	Catalog & Commercial	Marketplace • service detail • request • scope • invoice	Readiness and contract	Pending approval
+SUP01	Account & data	Account / CRM / settings	Architecture	Context clarification; mapped
+SUP02	Security & governance	Founder sign-in	Enrollment	Context clarification; mapped
+SUP03	Authentication & SMS	Account verification / recovery	Readiness	Context clarification; mapped
+SUP04	Payments	Billing / provider health	Readiness	Context clarification; mapped
+SUP05	AI OMS	Founder AI providers / cost	Readiness	Context clarification; mapped
+SUP06	Governance	Design review	Approval	Context clarification; mapped
+SUP07	Creative foundation	Service catalog / version history	Approval	Context clarification; mapped
+SUP08	Release / security	Founder readiness	Release	Context clarification; mapped
+SUP09	Design system	Public site / dashboard shell	Design review	Context clarification; mapped
