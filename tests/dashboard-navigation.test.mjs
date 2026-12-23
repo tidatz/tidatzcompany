@@ -36,3 +36,11 @@ test('route URL carries language and intent but never any permission',()=>{
  assert.equal(resolveRoute(url.split('?')[1]).view,'academy');
  assert.ok(!url.includes('role')&&!url.includes('token'));
 });
+test('master architecture workspaces cover operational and reserved routes without public Founder access',()=>{
+ for(const p of ['brand','integrations','reports','approvals','marketing','technology','creative'])assert.equal(resolveRoute('?view=business&section='+p).section,p);
+ for(const p of ['readiness','queue','customers','risk','quality','cost','providers','policies']){assert.equal(resolveRoute('?view=founder&section='+p).view,'account');assert.equal(resolveRoute('?view=founder&section='+p,{account:true,founder:true}).section,p)}
+ for(const p of ['lesson','progress','certificates'])assert.equal(resolveRoute('?view=academy&section='+p).section,p);
+ assert.doesNotMatch(html,/hero-brand/);
+ assert.match(html,/id="knowledge-form" hidden/);
+ assert.match(html,/id="connection-form" hidden/);
+});
