@@ -40,6 +40,7 @@ const plans={
  BC09:[research('product-passport','Verify SKU identity and reference material',['verified SKU','variants','color/packaging references']),draft('product-direction','Plan controlled studio, packaging and ecommerce visuals',['product identity lock','concept labels','verified dielines']),render('product-assets','Produce product assets and eligible 3D/360/AR variants',['SKU fidelity','visual sources','print specs']),qa('product-qa','Verify accuracy, rights and packaging requirements',['identity QA','label facts','dieline verification','print QA']),external('distribution','publish','Distribute approved product assets',['approved SKU set','channel permissions'],'social')]
 };
 export const plannedServices=Object.freeze(Object.keys(plans));
+export function optionalServiceTasks(serviceId){return (plans[serviceId]||[]).filter(s=>s.optional===true).map(s=>s.key);}
 export function compileServicePlan({serviceId,businessId,scopeReference,scopeVersion,deliveryModel,budgetMinor,currency,optionalTasks=[]}={}){
  const service=catalog.find(s=>s.id===serviceId);
  if(!service||service.designStatus!=='approved'||!plans[serviceId])throw new Error('Service design not approved');

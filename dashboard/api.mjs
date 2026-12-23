@@ -1,5 +1,5 @@
 // Only a publishable key belongs in this browser client. Tokens are held in memory.
-const methods=Object.freeze({tida_service_catalog:['GET'],tida_profiles:['GET','POST','PATCH'],tida_businesses:['GET','POST','PATCH'],tida_contacts:['GET','POST','PATCH','DELETE'],tida_inquiries:['GET','POST'],tida_academy_goals:['GET','POST','DELETE'],tida_founders:['GET'],tida_audit_events:['GET'],tida_work_orders:['GET'],tida_order_approvals:['GET'],tida_order_deliverables:['GET']});
+const methods=Object.freeze({tida_service_catalog:['GET'],tida_profiles:['GET','POST','PATCH'],tida_businesses:['GET','POST','PATCH'],tida_contacts:['GET','POST','PATCH','DELETE'],tida_inquiries:['GET','POST'],tida_academy_goals:['GET','POST','DELETE'],tida_founders:['GET'],tida_audit_events:['GET'],tida_work_orders:['GET'],tida_order_approvals:['GET'],tida_order_deliverables:['GET'],tida_request_steps:['GET'],tida_request_events:['GET','POST']});
 export function createClient({url,key,fetcher=fetch,smsOnboardingEnabled=false}) {
   if (!/^https:\/\/[a-z0-9-]+\.supabase\.co$/.test(url) || !key.startsWith('sb_publishable_')) throw new Error('Invalid public configuration');
   let token=null, user=null, pendingPhone=null;
