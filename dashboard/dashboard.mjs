@@ -1,6 +1,6 @@
 import {config} from './config.mjs';
 import {createClient} from './api.mjs';
-import {resolveRoute,routeURL,canWrite,sections} from './navigation.mjs';
+import {resolveRoute,routeURL,canWrite,sections,dashboardNavigation,isPublicDashboardPage} from './navigation.mjs';
 import {createInquiryInput,sameRequest} from './request-client.mjs';
 const api=createClient(config),$=id=>document.getElementById(id);
 let lang='sw',account=null,founder=false,pending=false,businesses=[],selected='',services=null,previews={},generation=0,tenantGeneration=0,route;
@@ -10,10 +10,10 @@ let intent=resolveRoute(location.search).intent,requestOptions=null,pendingReque
 const say=(sw,en)=>lang==='sw'?sw:en;
 const nav={
  business:{
- overview:['Muhtasari','Overview','Kazi, mahitaji na hatua zako kwa biashara iliyochaguliwa.','Your business activity, priorities and service work.'],
+ overview:['Muhtasari','Overview','Huduma na kazi za biashara yako.','Your business services and upcoming work.'],
  crm:['CRM','CRM','Simamia mawasiliano na hatua za pipeline.','Manage contacts and pipeline stages.'],
- services:['Huduma','Service catalog','Chagua huduma kulingana na utayari na mahitaji.','Browse the approved portfolio and readiness.'],
- projects:['Miradi na maombi','Projects & requests','Fuatilia wigo, workflow na rekodi.','Track requests, workflows and commissioned work.'],
+ services:['Huduma','Explore services','Tafuta huduma inayokidhi mahitaji yako.','Find the right service for your business.'],
+ projects:['Miradi','My projects','Fuatilia wigo, workflow na rekodi.','Track requests, workflows and commissioned work.'],
  approvals:['Idhini','Approvals','Kagua idhini za toleo la wigo.','Review versioned scope approvals.'],
  deliverables:['Makabidhiano','Deliverables','Kagua kazi zilizothibitishwa na omba marekebisho.','Review verified deliveries and request revisions.'],
  brand:['Chapa na maarifa','Brand & assets','Maarifa ya biashara, chapa na vyanzo.','Business knowledge, brand and provenance.'],
@@ -24,8 +24,8 @@ const nav={
  marketing:['Marketing workspace','Marketing workspace','Mahitaji ya Digital Marketing.','Digital Marketing service workflows.'],
  technology:['Technology workspace','Technology workspace','Mahitaji ya Technology & Software.','Technology & Software service workflows.'],
  creative:['Creative workspace','Creative workspace','Mahitaji ya Branding & Creative.','Branding & Creative service workflows.']},
- academy:{overview:['Masomo yangu','My learning','Malengo na maendeleo ya mafunzo.','Your personal learning workspace.'],learning:['Programu','Programs','Upatikanaji wa programu za Academy.','Academy program availability.'],lesson:['Sehemu ya mafunzo','Learning workspace','Muundo wa mafunzo baada ya idhini.','Learning workspace after approved Academy design.'],progress:['Maendeleo','Progress','Maendeleo yaliyothibitishwa.','Verified learning progress.'],certificates:['Vyeti','Certificates','Vyeti vinavyostahili.','Verified qualification only.'],goals:['Malengo','Learning goals','Panga malengo yako.','Set your learning goals.']},
- founder:{overview:['Muhtasari wa OMS','Command overview','Utayari, hatari, uendeshaji na gharama.','Readiness, risk, execution and cost oversight.'],readiness:['Utayari wa huduma','Department readiness','Ushahidi wa utayari kwa kila huduma.','Service-level readiness evidence.'],queue:['Utekelezaji OMS','OMS execution','Rekodi za jobs na udhibiti wa utekelezaji.','Jobs and execution control.'],customers:['Wateja na biashara','Customers & businesses','Taarifa za uendeshaji zilizoidhinishwa.','Authorized operational metadata.'],inquiries:['Mahitaji','Customer requests','Mahitaji ya huduma.','Customer service requests.'],orders:['Oda','Orders','Uangalizi wa kazi.','Recorded work orders.'],risk:['Idhini za hatari','Risk approvals','Vitendo vya hatari lazima vithibitishwe.','Risk decisions require verified evidence.'],quality:['Ubora na ushahidi','QA & evidence','Ushahidi wa QA.','Verified quality evidence.'],cost:['Gharama na malipo','Costs & settlements','Reservation, settlement na bajeti.','Cost reservations, settlement and limits.'],providers:['Providers na access','Providers & access','Provider status bila secrets.','Provider status without secrets.'],audit:['Usalama na audit','Security & audit','Rekodi za shughuli.','Recorded audit activity.'],policies:['Sera na udhibiti','Policies & controls','Udhibiti wa AI, SMS na malipo.','AI, SMS and payment gates.']}
+ academy:{overview:['Masomo yangu','My learning','Malengo na maendeleo ya mafunzo.','Your personal learning workspace.'],learning:['Kozi','Explore courses','Angalia mada na upatikanaji wa kozi.','Explore learning topics and course availability.'],lesson:['Masomo','My lessons','Muundo wa mafunzo baada ya idhini.','Learning workspace after approved Academy design.'],progress:['Maendeleo','Progress','Maendeleo yaliyothibitishwa.','Verified learning progress.'],certificates:['Vyeti','Certificates','Vyeti vinavyostahili.','Verified qualification only.'],goals:['Malengo','Learning goals','Panga malengo yako.','Set your learning goals.']},
+ founder:{overview:['Muhtasari','Overview','Utayari, hatari, uendeshaji na gharama.','Readiness, risk, execution and cost oversight.'],readiness:['Utayari wa huduma','Department readiness','Ushahidi wa utayari kwa kila huduma.','Service-level readiness evidence.'],queue:['Utekelezaji OMS','OMS execution','Rekodi za jobs na udhibiti wa utekelezaji.','Jobs and execution control.'],customers:['Wateja na biashara','Customers & businesses','Taarifa za uendeshaji zilizoidhinishwa.','Authorized operational metadata.'],inquiries:['Mahitaji','Customer requests','Mahitaji ya huduma.','Customer service requests.'],orders:['Oda','Orders','Uangalizi wa kazi.','Recorded work orders.'],risk:['Idhini za hatari','Risk approvals','Vitendo vya hatari lazima vithibitishwe.','Risk decisions require verified evidence.'],quality:['Ubora na ushahidi','QA & evidence','Ushahidi wa QA.','Verified quality evidence.'],cost:['Gharama na malipo','Costs & settlements','Reservation, settlement na bajeti.','Cost reservations, settlement and limits.'],providers:['Providers na access','Providers & access','Provider status bila secrets.','Provider status without secrets.'],audit:['Usalama na audit','Security & audit','Rekodi za shughuli.','Recorded audit activity.'],policies:['Sera na udhibiti','Policies & controls','Udhibiti wa AI, SMS na malipo.','AI, SMS and payment gates.']}
 };
 let records={businesses:null,contacts:null,inquiries:null,orders:null,deliverables:null,goals:null,founderInquiries:null,founderOrders:null,audit:null,knowledge:null,connections:null,feedback:null,snapshot:null};
 function node(tag,value,cls){const el=document.createElement(tag);if(value!==undefined)el.textContent=String(value);if(cls)el.className=cls;return el;}
@@ -65,13 +65,19 @@ function renderRoute(){
    $('preview-banner').hidden=!!account;
    for(const v of ['business','academy','founder'])$(v+'-tab').setAttribute('aria-current',String(view===v));
    const name=view==='founder'?'Founder Dashboard':view==='academy'?'Academy Dashboard':'Business Dashboard';
-   $('workspace-label').textContent=name;
+   $('workspace-label').textContent=view==='business'?say('Huduma zangu','My services'):view==='academy'?say('Masomo yangu','My learning'):'Founder';
    const item=nav[view][section],label=say(item[0],item[1]);
    $('section-label').textContent=label;$('page-title').textContent=label;$('page-description').textContent=say(item[2],item[3]);
-   $('tenant-control').hidden=view!=='business';
+   $('tenant-control').hidden=view!=='business'||!account;
    const n=$('section-nav');n.replaceChildren();
-   for(const [s,v] of Object.entries(nav[view])){if(['marketing','technology','creative'].includes(s))continue;if(s==='overview'||(view==='business'&&s==='brand')||(view==='founder'&&s==='cost')||(view==='academy'&&s==='goals'))n.append(node('div',s==='overview'?say('Workspace','Workspace'):view==='founder'?say('Udhibiti','Governance'):view==='academy'?say('Akaunti','Account'):say('Mali za biashara','Business assets'),'nav-group-label'));const b=node('button',say(v[0],v[1]),'nav-item');b.type='button';b.dataset.route=view+'/'+s;if(s===section)b.setAttribute('aria-current','page');n.append(b);}
-   document.querySelectorAll('[data-page]').forEach(el=>{el.hidden=el.dataset.page!==view+'/'+section;});
+   const menu=dashboardNavigation(view,{account:!!account});
+   function navButton(s){const v=nav[view][s],b=node('button',say(v[0],v[1]),'nav-item');b.type='button';b.dataset.route=view+'/'+s;if(s===section)b.setAttribute('aria-current','page');return b;}
+   for(const s of menu.primary)n.append(navButton(s));
+   if(menu.secondary.length){const more=node('details',undefined,'nav-more');more.append(node('summary',say('Mipangilio na zaidi','Settings & more')));more.open=menu.secondary.includes(section);for(const s of menu.secondary)more.append(navButton(s));n.append(more);}
+   const visitor=!account&&!isPublicDashboardPage(view,section);
+   $('visitor-workspace').hidden=!visitor;
+   $('guest-business').hidden=!visitor||view!=='business';$('guest-academy').hidden=!visitor||view!=='academy';
+   document.querySelectorAll('[data-page]').forEach(el=>{el.hidden=visitor||el.dataset.page!==view+'/'+section;});
    document.title='TIDA TZ | '+name+' · '+label;
  }else{
    document.querySelectorAll('[data-page]').forEach(el=>el.hidden=true);
@@ -95,11 +101,12 @@ function renderCatalog(){
  if(services.length===0){$('catalog-status').textContent=say('Catalog haipatikani','Catalog unavailable');root.append(node('p',say('Hakuna huduma inayoweza kuagizwa.','No service can be ordered.'),'gate'));setControls();return;}
  const visible=services.filter(s=>(!dept||s.department===dept)&&(!search||[s.name,s.id,s.department].join(' ').toLowerCase().includes(search)));
  $('catalog-status').textContent=say(visible.length+' huduma',visible.length+(visible.length===1?' service':' services'));
- const reserved=['Automation & AI','Consulting','Management','Academy'].filter(d=>(!dept||dept===d)&&(!search||d.toLowerCase().includes(search)));if(!visible.length&&!reserved.length)root.append(node('p',say('Hakuna huduma inayolingana na utafutaji.','No matching services.'),'gate'));
+ const reserved=['Automation & AI','Consulting','Management'].filter(d=>(!dept||dept===d)&&(!search||d.toLowerCase().includes(search)));if(!visible.length&&!reserved.length)root.append(node('p',say('Hakuna huduma inayolingana na utafutaji.','No matching services.'),'gate'));
  for(const s of visible){
    const card=node('article',undefined,'service');
-   card.append(node('strong',s.name),node('small',s.department),node('span',s.design_status==='review'?say('Muundo unasubiri idhini','Design awaiting approval'):say('Utayari unahitajika','Readiness required'),'status-chip'));
-   if(Array.isArray(previews[s.id])){const details=node('details'),summary=node('summary',say('Muhtasari wa workflow','Workflow preview'));details.append(summary);const steps=node('ol');for(const step of previews[s.id])steps.append(node('li',step.title+(step.optional?' · '+say('Hiari','Optional'):'')));details.append(steps);card.append(details);}
+   card.append(node('strong',s.name),node('small',s.department),node('span',s.design_status==='review'?say('Bado haipatikani','Not available yet'):say('Thibitisha upatikanaji','Check availability'),'status-chip'));
+   if(Array.isArray(previews[s.id])){const details=node('details'),summary=node('summary',say('Hatua za huduma','Service steps'));details.append(summary);const steps=node('ol');for(const step of previews[s.id])steps.append(node('li',step.title+(step.optional?' · '+say('Hiari','Optional'):'')));details.append(steps);card.append(details);}
+   if(!account&&s.design_status==='approved'){const a=node('a',say('Uliza kuhusu huduma','Ask about service'),'text-link');a.href='https://wa.me/255740703069?text='+encodeURIComponent(say('Habari TIDA TZ, naomba taarifa kuhusu ','Hello TIDA TZ, I would like information about ')+s.name+'.');card.append(a);}
    if(writable(true)&&s.design_status==='approved'){const b=node('button',say('Hifadhi hitaji','Record interest'),'text-link');b.type='button';b.onclick=()=>{$('service-select').value=s.id;renderOptions();$('inquiry-form').querySelector('textarea').focus();};card.append(b);}
    root.append(card);
  }
@@ -288,4 +295,5 @@ busyForm('inquiry-form',async(input,form)=>{
 busyForm('goal-form',async(input,form)=>{if(!writable())throw Error('Not verified');const rows=await api.data('tida_academy_goals',{method:'POST',body:{goal:input.goal.trim()}});if(!rows?.[0]?.id)throw Error('Unverified save');form.reset();await loadGoals();notice('Lengo limehifadhiwa.','Goal saved.');});
 busyForm('knowledge-form',async(input,form)=>{if(!writable(true))throw Error('No business');const rows=await api.data('tida_knowledge_items',{method:'POST',body:{business_id:selected,category:input.category,title:input.title.trim(),content:input.content.trim()}});if(!rows?.[0]?.id)throw Error('Unverified save');form.reset();await loadBusinessRecords();notice('Maarifa yamehifadhiwa; bado hayajathibitishwa.','Knowledge saved; customer supplied, not verified.');});
 busyForm('connection-form',async(input,form)=>{if(!writable(true))throw Error('No business');const rows=await api.data('tida_connection_requests',{method:'POST',body:{business_id:selected,channel:input.channel,purpose:input.purpose.trim()}});if(!rows?.[0]?.id)throw Error('Unverified save');form.reset();await loadBusinessRecords();notice('Ombi limehifadhiwa; hakuna connection iliyowashwa.','Request saved; no connection was activated.');});
+const initialDepartment=params.get('department');if(initialDepartment&&[...$('department').options].some(o=>o.value===initialDepartment))$('department').value=initialDepartment;
 readRoute();translate();renderRecords();loadCatalog();loadPreviews();loadRequestOptions();

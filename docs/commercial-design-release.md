@@ -1,0 +1,9 @@
+# Simplified commercial design
+
+The user approved the direction of a Technology & Digital Marketing Company with two visible offerings: Digital Marketing & Tech Services and Online Courses, and requested that database work be deferred. This release edits presentation only; no SQL, database records, auth gate, provider keys, billing, AI execution policy or service readiness is changed.
+
+- Public pages: `/`, `/services/`, `/courses/`. Existing company logo, navy/gold identity, original photo sources and approved contact details retained. Language switch is bilingual, service categories map to the existing catalog, and contact actions open the customer's own WhatsApp or email application; no message or payment is sent automatically.
+- Public service areas are available to browse, not to purchase. Existing operational status remains the source of truth. Detailed workflows are still available via the existing public catalog. Automation, consulting and management remain grouped under business support; no execution capability is asserted. The unrelated product portfolio is no longer a top-level public offering; source history and product domains remain unchanged.
+- Online Courses displays learning areas, not invented course products, prices, enrollments, lessons, progress or certificates. Course activation remains pending real content and backend approval.
+- One account, services and learning workspaces remain. Primary navigation is task-oriented. Guest routes display honest access information, not blank or fictitious private metrics; no Founder access is available to an unverified account. Authorized business and Founder advanced screens remain accessible via Settings & more or their existing routes.
+- Existing approved Master Blueprint decisions and traceability records are preserved. All prior server-side permissions, signed hooks and readiness restrictions remain in place. No new subscription or spend.
